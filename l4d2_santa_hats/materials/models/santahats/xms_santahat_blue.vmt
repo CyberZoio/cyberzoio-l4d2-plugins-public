@@ -1,0 +1,13 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/santahats/xms_santahat"
+	"$blendtintbybasealpha" "1"
+	"$blendtintcoloroverbase" "0"
+	"$color2" "{88 133 162}"
+
+	"$phong" "1"
+	"$phongboost" "1"
+	"$phongexponent" "5"
+	"$phongfresnelranges" "[.2 .5 1]"
+	"$halflambert" "1"
+}

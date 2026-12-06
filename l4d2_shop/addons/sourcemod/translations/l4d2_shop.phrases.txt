@@ -1,0 +1,1150 @@
+"Phrases"
+{
+
+	"SYSTEM"
+	{
+		"en"		"{ORANGE}[{GREEN}SHOP{ORANGE}]{DEFAULT} "
+		"pt"		"{ORANGE}[{GREEN}LOJA{ORANGE}]{DEFAULT} "
+		"pt_p"		"{ORANGE}[{GREEN}LOJA{ORANGE}]{DEFAULT} "
+		"es"		"{ORANGE}[{GREEN}TIENDA{ORANGE}]{DEFAULT} "
+		"las"		"{ORANGE}[{GREEN}TIENDA{ORANGE}]{DEFAULT} "
+	}
+
+	"ADVERTISEMENT"
+	{
+		"en"		"{DEFAULT}Type {CYAN}!buy{DEFAULT} to open {CYAN}Shop"
+		"pt"		"{DEFAULT}Digite {CYAN}!buy{DEFAULT} para abrir a {CYAN}Loja"
+		"pt_p"		"{DEFAULT}Escreve {CYAN}!buy{DEFAULT} para abrir a {CYAN}Loja"
+		"es"		"{DEFAULT}Escribe {CYAN}!buy{DEFAULT} para abrir la {CYAN}Tienda"
+		"las"		"{DEFAULT}Escribe {CYAN}!buy{DEFAULT} para abrir la {CYAN}Tienda"
+	}
+
+
+	"NOT_ENOUGH_POINTS"
+	{
+		"#format"  "{1:d},{2:d}"
+		"en"		"You have not enough points. (Cost: {ORANGE}{1}{DEFAULT}, Yours: {ORANGE}{2}{DEFAULT})"
+		"pt"		"Você não tem pontos suficientes. (Custo: {ORANGE}{1}{DEFAULT}, Seus pontos: {ORANGE}{2}{DEFAULT})"
+		"pt_p"		"Não tens pontos suficientes. (Custo: {ORANGE}{1}{DEFAULT}, Os teus pontos: {ORANGE}{2}{DEFAULT})"
+		"es"		"No tienes suficientes puntos. (Coste: {ORANGE}{1}{DEFAULT}, Tus puntos: {ORANGE}{2}{DEFAULT})"
+		"las"		"No tienes suficientes puntos. (Costo: {ORANGE}{1}{DEFAULT}, Tus puntos: {ORANGE}{2}{DEFAULT})"
+	}
+
+	"FAILED_TO_BUY"
+	{
+		"#format"  "{1:s}"
+		"en"		"Failed to buy {ORANGE}{1}{DEFAULT}!"
+		"pt"		"Falha ao comprar {ORANGE}{1}{DEFAULT}!"
+		"pt_p"		"Falha ao comprar {ORANGE}{1}{DEFAULT}!"
+		"es"		"¡Error al comprar {ORANGE}{1}{DEFAULT}!"
+		"las"		"¡Error al comprar {ORANGE}{1}{DEFAULT}!"
+	}
+
+	"REWARD_POINTS"
+	{
+		"#format"  "{1:d}"
+		"en"		"{DEFAULT}Reward: {GREEN}{1}{DEFAULT} points. "
+		"pt"		"{DEFAULT}Recompensa: {GREEN}{1}{DEFAULT} pontos. "
+		"pt_p"		"{DEFAULT}Recompensa: {GREEN}{1}{DEFAULT} pontos. "
+		"es"		"{DEFAULT}Recompensa: {GREEN}{1}{DEFAULT} puntos. "
+		"las"		"{DEFAULT}Recompensa: {GREEN}{1}{DEFAULT} puntos. "
+	}
+
+	"KILLED_INFECTED"
+	{
+		"#format"  "{1:d}"
+		"en"		"Killed {ORANGE}{1}{DEFAULT} infected! "
+		"pt"		"Matou {ORANGE}{1}{DEFAULT} infectados! "
+		"pt_p"		"Mataste {ORANGE}{1}{DEFAULT} infectados! "
+		"es"		"¡Has matado a {ORANGE}{1}{DEFAULT} infectados! "
+		"las"		"¡Mataste a {ORANGE}{1}{DEFAULT} infectados! "
+	}
+
+	"KILLED_SPECIAL_INFECTED"
+	{
+		"en"		"Killed {ORANGE}Special Infected{DEFAULT}! "
+		"pt"		"Matou um {ORANGE}Infectado Especial{DEFAULT}! "
+		"pt_p"		"Mataste um {ORANGE}Infectado Especial{DEFAULT}! "
+		"es"		"¡Has matado a un {ORANGE}Infectado Especial{DEFAULT}! "
+		"las"		"¡Mataste a un {ORANGE}Infectado Especial{DEFAULT}! "
+	}
+
+	"REVIVED_TEAMMATE"
+	{
+		"en"		"Revived a teammate. "
+		"pt"		"Reviveu um companheiro. "
+		"pt_p"		"Reanimaste um companheiro. "
+		"es"		"Has reanimado a un compañero. "
+		"las"		"Reviviste a un compañero. "
+	}
+
+	"REVIVED_TEAMMATE_LEDGE"
+	{
+		"en"		"Revived a teammate on ledge. "
+		"pt"		"Salvou um companheiro pendurado. "
+		"pt_p"		"Salvaste um companheiro pendurado. "
+		"es"		"Has salvado a un compañero colgado. "
+		"las"		"Salvaste a un compañero colgado. "
+	}
+
+	"PROTECTED_TEAMMATE"
+	{
+		"en"		"Protected a teammate. "
+		"pt"		"Protegeu um companheiro. "
+		"pt_p"		"Protegeste um companheiro. "
+		"es"		"Has protegido a un compañero. "
+		"las"		"Protegiste a un compañero. "
+	}
+
+	"HEALED_TEAMMATE"
+	{
+		"en"		"Healed a teammate. "
+		"pt"		"Curou um companheiro. "
+		"pt_p"		"Curaste um companheiro. "
+		"es"		"Has curado a un compañero. "
+		"las"		"Curaste a un compañero. "
+	}
+
+	"BURNED_TANK"
+	{
+		"en"		"Burned {ORANGE}Tank{DEFAULT}! "
+		"pt"		"Queimou o {ORANGE}Tank{DEFAULT}! "
+		"pt_p"		"Queimaste o {ORANGE}Tank{DEFAULT}! "
+		"es"		"¡Has quemado al {ORANGE}Tank{DEFAULT}! "
+		"las"		"¡Quemaste al {ORANGE}Tank{DEFAULT}! "
+	}
+
+	"KILLED_WITCH"
+	{
+		"en"		"Killed {ORANGE}Witch{DEFAULT}! "
+		"pt"		"Matou a {ORANGE}Witch{DEFAULT}! "
+		"pt_p"		"Mataste a {ORANGE}Witch{DEFAULT}! "
+		"es"		"¡Has matado a la {ORANGE}Witch{DEFAULT}! "
+		"las"		"¡Mataste a la {ORANGE}Witch{DEFAULT}! "
+	}
+
+	"KILLED_WITCH_ONE_SHOT"
+	{
+		"en"		"Killed {ORANGE}Witch{DEFAULT} in one shot! "
+		"pt"		"Matou a {ORANGE}Witch{DEFAULT} com um tiro! "
+		"pt_p"		"Mataste a {ORANGE}Witch{DEFAULT} com um único tiro! "
+		"es"		"¡Has matado a la {ORANGE}Witch{DEFAULT} de un tiro! "
+		"las"		"¡Mataste a la {ORANGE}Witch{DEFAULT} de un solo tiro! "
+	}
+
+	"KILLED_TANK"
+	{
+		"en"		"Survivors defeated {ORANGE}Tank{DEFAULT}! "
+		"pt"		"Os sobreviventes derrotaram o {ORANGE}Tank{DEFAULT}! "
+		"pt_p"		"Os sobreviventes derrotaram o {ORANGE}Tank{DEFAULT}! "
+		"es"		"¡Los supervivientes han derrotado al {ORANGE}Tank{DEFAULT}! "
+		"las"		"¡Los sobrevivientes derrotaron al {ORANGE}Tank{DEFAULT}! "
+	}
+
+	"MENU_POINTS"
+	{
+		"#format"  "{1:d}"
+		"en"		"Points Balance: {1}"
+		"pt"		"Saldo de Pontos: {1}"
+		"pt_p"		"Saldo de Pontos: {1}"
+		"es"		"Saldo de puntos: {1}"
+		"las"		"Saldo de puntos: {1}"
+	}
+
+	"SHOP_INFECTED"
+	{
+		"en"		"Infected Shop"
+		"pt"		"Loja dos Infectados"
+		"pt_p"		"Loja dos Infectados"
+		"es"		"Tienda de Infectados"
+		"las"		"Tienda de Infectados"
+	}
+
+	"SHOP_SMGS"
+	{
+		"en"		"SMG Shop"
+		"pt"		"Submetralhadoras (SMGs)"
+		"pt_p"		"Submetralhadoras (SMGs)"
+		"es"		"Subfusiles (SMGs)"
+		"las"		"Subfusiles (SMGs)"
+	}
+
+	"SHOP_RIFLES"
+	{
+		"en"		"Rifle Shop"
+		"pt"		"Rifles"
+		"pt_p"		"Espingardas (Rifles)"
+		"es"		"Fusiles (Rifles)"
+		"las"		"Rifles"
+	}
+
+	"SHOP_SNIPERS"
+	{
+		"en"		"Sniper Shop"
+		"pt"		"Snipers"
+		"pt_p"		"Snipers"
+		"es"		"Francotiradores"
+		"las"		"Francotiradores"
+	}
+
+	"SHOP_SHOTGUNS"
+	{
+		"en"		"Shotgun Shop"
+		"pt"		"Escopetas (Shotguns)"
+		"pt_p"		"Caçadeiras (Shotguns)"
+		"es"		"Escopetas"
+		"las"		"Escopetas"
+	}
+
+	"SHOP_OTHERS"
+	{
+		"en"		"Other Guns Shop"
+		"pt"		"Outras Armas"
+		"pt_p"		"Outras Armas"
+		"es"		"Otras Armas"
+		"las"		"Otras Armas"
+	}
+
+	"SHOP_SF_TRIAL"
+	{
+		"en"		"Trial Shop"
+		"pt"		"Loja Temporária"
+		"pt_p"		"Loja Temporária"
+		"es"		"Tienda Temporal"
+		"las"		"Tienda Temporal"
+	}
+
+	"SHOP_SF_PERMANENT"
+	{
+		"en"		"Permanent Shop"
+		"pt"		"Loja Permanente"
+		"pt_p"		"Loja Permanente"
+		"es"		"Tienda Permanente"
+		"las"		"Tienda Permanente"
+	}
+
+	"AUTO_BHOP"
+	{
+		"en"		"Auto Jump (Bhop)"
+		"pt"		"Pulo Automático (Bhop)"
+		"pt_p"		"Salto Automático (Bhop)"
+		"es"		"Salto Automático (Bhop)"
+		"las"		"Salto Automático (Bhop)"
+	}
+
+	"GRAY_AMMO"
+	{
+		"en"		"Gray Ammo"
+		"pt"		"Munição Cinza"
+		"pt_p"		"Munição Cinzenta"
+		"es"		"Munición Gris"
+		"las"		"Munición Gris"
+	}
+
+	"GREEN_AMMO"
+	{
+		"en"		"Green Ammo"
+		"pt"		"Munição Verde"
+		"pt_p"		"Munição Verde"
+		"es"		"Munición Verde"
+		"las"		"Munición Verde"
+	}
+
+	"BLUE_AMMO"
+	{
+		"en"		"Blue Ammo"
+		"pt"		"Munição Azul"
+		"pt_p"		"Munição Azul"
+		"es"		"Munición Azul"
+		"las"		"Munición Azul"
+	}
+
+	"GOLD_AMMO"
+	{
+		"en"		"Gold Ammo"
+		"pt"		"Munição Dourada"
+		"pt_p"		"Munição Dourada"
+		"es"		"Munición Dorada"
+		"las"		"Munición Dorada"
+	}
+
+	"RED_AMMO"
+	{
+		"en"		"Red Ammo"
+		"pt"		"Munição Vermelha"
+		"pt_p"		"Munição Vermelha"
+		"es"		"Munición Roja"
+		"las"		"Munición Roja"
+	}
+
+	"PERMANENT"
+	{
+		"en"		"(Permanent)"
+		"pt"		"(Permanente)"
+		"pt_p"		"(Permanente)"
+		"es"		"(Permanente)"
+		"las"		"(Permanente)"
+	}
+
+	"ONE_ROUND"
+	{
+		"en"		"(One Round)"
+		"pt"		"(Uma Rodada)"
+		"pt_p"		"(Uma Ronda)"
+		"es"		"(Una Ronda)"
+		"las"		"(Una Ronda)"
+	}
+
+	"REFUNDED"
+	{
+		"#format"  "{1:d}"
+		"en"		"Refound {GREEN}{1}{DEFAULT} points."
+		"pt"		"Reembolsado {GREEN}{1}{DEFAULT} pontos."
+		"pt_p"		"Reembolsados {GREEN}{1}{DEFAULT} pontos."
+		"es"		"Reembolsados {GREEN}{1}{DEFAULT} puntos."
+		"las"		"Reembolsados {GREEN}{1}{DEFAULT} puntos."
+	}
+
+	"IS_IN_YOUR_BAG"
+	{
+		"#format"  "{1:s}"
+		"en"		"You already have {ORANGE}{1}{DEFAULT}."
+		"pt"		"Você já possui {ORANGE}{1}{DEFAULT}."
+		"pt_p"		"Já tens {ORANGE}{1}{DEFAULT}."
+		"es"		"Ya tienes {ORANGE}{1}{DEFAULT}."
+		"las"		"Ya tienes {ORANGE}{1}{DEFAULT}."
+	}
+
+	"MENU_BUY_CONFIRM"
+	{
+		"#format"  "{1:s},{2:d},{3:d},{4:d}"
+		"en"		"Product: {1}\nCost: {2}\n(Your Points: {3})\n"
+		"pt"		"Item: {1}\nCusto: {2}\n(Seus Pontos: {3})\n"
+		"pt_p"		"Artigo: {1}\nCusto: {2}\n(Os teus pontos: {3})\n"
+		"es"		"Producto: {1}\nCoste: {2}\n(Tus puntos: {3})\n"
+		"las"		"Producto: {1}\nCosto: {2}\n(Tus puntos: {3})\n"
+	}
+
+	"SUCCEED_TO_BUY"
+	{
+		"#format"  "{1:s},{2:d},{3:d}"
+		"en"		"Buy {ORANGE}{1}{GREEN} successfully! Cost {ORANGE}{2}{DEFAULT} points, balance: {GREEN}}{3}{DEFAULT}."
+		"pt"		"Comprou {ORANGE}{1}{GREEN} com sucesso! Custo: {ORANGE}{2}{DEFAULT} pontos, saldo: {GREEN}{3}{DEFAULT}."
+		"pt_p"		"Compraste {ORANGE}{1}{GREEN} com sucesso! Custo: {ORANGE}{2}{DEFAULT} pontos, saldo: {GREEN}{3}{DEFAULT}."
+		"es"		"¡Has comprado {ORANGE}{1}{GREEN} correctamente! Coste: {ORANGE}{2}{DEFAULT} puntos, saldo: {GREEN}{3}{DEFAULT}."
+		"las"		"¡Compraste {ORANGE}{1}{GREEN} con éxito! Costo: {ORANGE}{2}{DEFAULT} puntos, saldo: {GREEN}{3}{DEFAULT}."
+	}
+
+	"SUCCEED_TO_LOAD"
+	{
+		"#format"  "{1:s},{2:d}"
+		"en"		"ID:{ORANGE}{1}%{DEFAULT}, Points: {GREEN}{2}{DEFAULT}."
+		"pt"		"ID: {ORANGE}{1}{DEFAULT}, Pontos: {GREEN}{2}{DEFAULT}."
+		"pt_p"		"ID: {ORANGE}{1}{DEFAULT}, Pontos: {GREEN}{2}{DEFAULT}."
+		"es"		"ID: {ORANGE}{1}{DEFAULT}, Puntos: {GREEN}{2}{DEFAULT}."
+		"las"		"ID: {ORANGE}{1}{DEFAULT}, Puntos: {GREEN}{2}{DEFAULT}."
+	}
+
+	"ENABLED"
+	{
+		"en"	   "Enabled"
+		"pt"	   "Ativado"
+		"pt_p"	   "Ativado"
+		"es"	   "Activado"
+		"las"	   "Activado"
+	}
+
+	"DISABLED"
+	{
+		"en"	   "Disabled"
+		"pt"	   "Desativado"
+		"pt_p"	   "Desativado"
+		"es"	   "Desactivado"
+		"las"	   "Desactivado"
+	}
+
+	"ADMIN_ADD_POINT"
+	{
+		"#format"  "{1:d}"
+		"en" 		"{ORANGE}Admin{DEFAULT} gave you: {GREEN}{1}{DEFAULT} points."
+		"pt" 		"{ORANGE}Admin{DEFAULT} deu a você: {GREEN}{1}{DEFAULT} pontos."
+		"pt_p" 		"{ORANGE}Admin{DEFAULT} deu-te: {GREEN}{1}{DEFAULT} pontos."
+		"es" 		"{ORANGE}Admin{DEFAULT} te ha dado: {GREEN}{1}{DEFAULT} puntos."
+		"las" 		"{ORANGE}Admin{DEFAULT} te dio: {GREEN}{1}{DEFAULT} puntos."
+	}
+
+	"ADMIN_CONFISCATE_POINT"
+	{
+		"#format"  "{1:d}"
+		"en" 		"Your {ORANGE}{1}{DEFAULT} points were confiscated by {ORANGE}Admin{DEFAULT}."
+		"pt" 		"Seus {ORANGE}{1}{DEFAULT} pontos foram confiscados pelo {ORANGE}Admin{DEFAULT}."
+		"pt_p" 		"Os teus {ORANGE}{1}{DEFAULT} pontos foram confiscados pelo {ORANGE}Admin{DEFAULT}."
+		"es" 		"{ORANGE}Admin{DEFAULT} te ha confiscado {ORANGE}{1}{DEFAULT} puntos."
+		"las" 		"{ORANGE}Admin{DEFAULT} te confiscó {ORANGE}{1}{DEFAULT} puntos."
+	}
+	"ADMIN_SET_POINT"
+	{
+		"#format"  "{1:d}"
+		"en" 		"{ORANGE}Admin{DEFAULT} set your points to {ORANGE}{1}{DEFAULT}"
+		"pt" 		"{ORANGE}Admin{DEFAULT} definiu seus pontos para {ORANGE}{1}{DEFAULT}"
+		"pt_p" 		"{ORANGE}Admin{DEFAULT} definiu os teus pontos para {ORANGE}{1}{DEFAULT}"
+		"es" 		"{ORANGE}Admin{DEFAULT} ha establecido tus puntos en {ORANGE}{1}{DEFAULT}"
+		"las" 		"{ORANGE}Admin{DEFAULT} estableció tus puntos en {ORANGE}{1}{DEFAULT}"
+	}
+
+	"MENU_TITLE_ADD_LIST"
+	{
+		"#format"  "{1:d}"
+		"en" 		"Reward: {1} Points"
+		"pt" 		"Dar: {1} Pontos"
+		"pt_p" 		"Dar: {1} Pontos"
+		"es" 		"Dar: {1} puntos"
+		"las" 		"Dar: {1} puntos"
+	}
+
+	"MENU_TITLE_CONFISCATE_LIST"
+	{
+		"#format"  "{1:d}"
+		"en" 		"Confiscate: {1} Points"
+		"pt" 		"Confiscar: {1} Pontos"
+		"pt_p" 		"Confiscar: {1} Pontos"
+		"es" 		"Confiscar: {1} puntos"
+		"las" 		"Confiscar: {1} puntos"
+	}
+
+	"MENU_TITLE_SET_LIST"
+	{
+		"#format"  "{1:d}"
+		"en" 		"Set: {1} Points"
+		"pt" 		"Definir: {1} Pontos"
+		"pt_p" 		"Definir: {1} Pontos"
+		"es" 		"Establecer: {1} puntos"
+		"las" 		"Establecer: {1} puntos"
+	}
+
+	"MENU_TITLE_POINTS_LIST"
+	{
+		"en" 		"Choose Points: "
+		"pt" 		"Escolha os Pontos: "
+		"pt_p" 		"Escolhe os Pontos: "
+		"es" 		"Elige los puntos: "
+		"las" 		"Elige los puntos: "
+	}
+
+	"MENU_ADD_POINTS"
+	{
+		"en" 		"Reward Points"
+		"pt" 		"Dar Pontos"
+		"pt_p" 		"Dar Pontos"
+		"es" 		"Dar puntos"
+		"las" 		"Dar puntos"
+	}
+
+	"MENU_REDUCE_POINTS"
+	{
+		"en" 		"Confiscate Points"
+		"pt" 		"Confiscar Pontos"
+		"pt_p" 		"Confiscar Pontos"
+		"es" 		"Confiscar puntos"
+		"las" 		"Confiscar puntos"
+	}
+
+	"MENU_SET_POINTS"
+	{
+		"en" 		"Set Points"
+		"pt" 		"Definir Pontos"
+		"pt_p" 		"Definir Pontos"
+		"es" 		"Establecer puntos"
+		"las" 		"Establecer puntos"
+	}
+
+	"MENU_ADMIN_OPTION"
+	{
+		"en" 		"Shop Commands"
+		"pt" 		"Comandos da Loja"
+		"pt_p" 		"Comandos da Loja"
+		"es" 		"Comandos de la Tienda"
+		"las" 		"Comandos de la Tienda"
+	}
+
+	"INVOICE"
+	{
+		"en"		"{ORANGE}INVOICE{DEFAULT}"
+		"pt"		"{ORANGE}RECIBO{DEFAULT}"
+		"pt_p"		"{ORANGE}FATURA{DEFAULT}"
+		"es"		"{ORANGE}FACTURA{DEFAULT}"
+		"las"		"{ORANGE}RECIBO{DEFAULT}"
+	}
+
+	"INVOICE_BUY_ITEM"
+	{
+		"en"		"Product: "
+		"pt"		"Item: "
+		"pt_p"		"Artigo: "
+		"es"		"Producto: "
+		"las"		"Producto: "
+	}
+
+	"INVOICE_PRICE"
+	{
+		"#format"  "{1:d}"
+		"en"		"Cost:{ORANGE}{1}{DEFAULT}"
+		"pt"		"Custo: {ORANGE}{1}{DEFAULT}"
+		"pt_p"		"Custo: {ORANGE}{1}{DEFAULT}"
+		"es"		"Coste: {ORANGE}{1}{DEFAULT}"
+		"las"		"Costo: {ORANGE}{1}{DEFAULT}"
+	}
+	"INVOICE_BUYER_INFO"
+	{
+		"#format"  "{1:N},{2:d}"
+		"en"		"Customer:{BLUE}{1}{DEFAULT}, Balance:{GREEN}{2}{DEFAULT}"
+		"pt"		"Cliente: {BLUE}{1}{DEFAULT}, Saldo: {GREEN}{2}{DEFAULT}"
+		"pt_p"		"Cliente: {BLUE}{1}{DEFAULT}, Saldo: {GREEN}{2}{DEFAULT}"
+		"es"		"Cliente: {BLUE}{1}{DEFAULT}, Saldo: {GREEN}{2}{DEFAULT}"
+		"las"		"Cliente: {BLUE}{1}{DEFAULT}, Saldo: {GREEN}{2}{DEFAULT}"
+	}
+	"INVOICE_THANKS"
+	{
+		"en"		"{GREEN}Thank you very much{DEFAULT}! {GREEN}Good luck{DEFAULT}!"
+		"pt"		"{GREEN}Muito obrigado{DEFAULT}! {GREEN}Boa sorte{DEFAULT}!"
+		"pt_p"		"{GREEN}Muito obrigado{DEFAULT}! {GREEN}Boa sorte{DEFAULT}!"
+		"es"		"¡{GREEN}Muchas gracias{DEFAULT}! ¡{GREEN}Buena suerte{DEFAULT}!"
+		"las"		"¡{GREEN}Muchas gracias{DEFAULT}! ¡{GREEN}Buena suerte{DEFAULT}!"
+	}
+	"INVOICE_END"
+	{
+		"en"		"================================="
+		"pt"		"================================="
+		"pt_p"		"================================="
+		"es"		"================================="
+		"las"		"================================="
+	}
+	"ammo"
+	{
+		"en"		"Refill Ammo"
+		"pt"		"Recarregar Munição"
+		"pt_p"		"Recarregar Munição"
+		"es"		"Recargar Munición"
+		"las"		"Recargar Munición"
+	}
+	"health"
+	{
+		"en"		"Full Health"
+		"pt"		"Vida Cheia"
+		"pt_p"		"Vida Máxima"
+		"es"		"Salud al Máximo"
+		"las"		"Vida al Máximo"
+	}
+
+
+	"kill"
+	{
+		"en"		"Suicide"
+		"pt"		"Suicídio"
+		"pt_p"		"Suicídio"
+		"es"		"Suicidio"
+		"las"		"Suicidio"
+	}
+	"boomer"
+	{
+		"en"		"Boomer"
+		"pt"		"Boomer"
+		"pt_p"		"Boomer"
+		"es"		"Boomer"
+		"las"		"Boomer"
+	}
+	"hunter"
+	{
+		"en"		"Hunter"
+		"pt"		"Hunter"
+		"pt_p"		"Hunter"
+		"es"		"Hunter"
+		"las"		"Hunter"
+	}
+	"smoker"
+	{
+		"en"		"Smoker"
+		"pt"		"Smoker"
+		"pt_p"		"Smoker"
+		"es"		"Smoker"
+		"las"		"Smoker"
+	}
+	"spitter"
+	{
+		"en"		"Spitter"
+		"pt"		"Spitter"
+		"pt_p"		"Spitter"
+		"es"		"Spitter"
+		"las"		"Spitter"
+	}
+	"charger"
+	{
+		"en"		"Charger"
+		"pt"		"Charger"
+		"pt_p"		"Charger"
+		"es"		"Charger"
+		"las"		"Charger"
+	}
+	"jockey"
+	{
+		"en"		"Jockey"
+		"pt"		"Jockey"
+		"pt_p"		"Jockey"
+		"es"		"Jockey"
+		"las"		"Jockey"
+	}
+	"tank"
+	{
+		"en"		"Tank"
+		"pt"		"Tank"
+		"pt_p"		"Tank"
+		"es"		"Tank"
+		"las"		"Tank"
+	}
+	"witch"
+	{
+		"en"		"Witch"
+		"pt"		"Witch"
+		"pt_p"		"Witch"
+		"es"		"Witch"
+		"las"		"Witch"
+	}
+	"mob"
+	{
+		"en"		"MOB"
+		"pt"		"Horda (Mob)"
+		"pt_p"		"Horda (Mob)"
+		"es"		"Horda (Mob)"
+		"las"		"Horda (Mob)"
+	}
+	"director_force_panic_event"
+	{
+		"en"		"Panic Event"
+		"pt"		"Evento de Pânico"
+		"pt_p"		"Evento de Pânico"
+		"es"		"Evento de Pánico"
+		"las"		"Evento de Pánico"
+	}
+
+
+	"SHOP_GUNS"
+	{
+		"en"		"Guns Shop"
+		"pt"		"Armas de Fogo"
+		"pt_p"		"Armas de Fogo"
+		"es"		"Armas de Fuego"
+		"las"		"Armas de Fuego"
+	}
+
+	"SHOP_MELEES"
+	{
+		"en"		"Melee Shop"
+		"pt"		"Armas Brancas"
+		"pt_p"		"Armas Corpo a Corpo"
+		"es"		"Armas Cuerpo a Cuerpo"
+		"las"		"Armas Cuerpo a Cuerpo"
+	}
+
+	"SHOP_THROWABLES"
+	{
+		"en"		"Throwables Shop"
+		"pt"		"Arremessáveis"
+		"pt_p"		"Arremessáveis"
+		"es"		"Arrojadizos"
+		"las"		"Arrojadizos"
+	}
+
+	"SHOP_AMMOS"
+	{
+		"en"		"Ammo Shop"
+		"pt"		"Munições e Melhorias"
+		"pt_p"		"Munições e Melhorias"
+		"es"		"Munición y Mejoras"
+		"las"		"Munición y Mejoras"
+	}
+
+	"SHOP_MEDICINES"
+	{
+		"en"		"Medicines Shop"
+		"pt"		"Itens Médicos"
+		"pt_p"		"Artigos Médicos"
+		"es"		"Suministros Médicos"
+		"las"		"Artículos Médicos"
+	}
+
+	"SHOP_SF"
+	{
+		"en"		"Special Shop"
+		"pt"		"Loja Especial"
+		"pt_p"		"Loja Especial"
+		"es"		"Tienda Especial"
+		"las"		"Tienda Especial"
+	}
+
+	"SHOP_SF_BAG"
+	{
+		"en"		"Special Bag"
+		"pt"		"Mochila Especial"
+		"pt_p"		"Mochila Especial"
+		"es"		"Mochila Especial"
+		"las"		"Mochila Especial"
+	}
+
+	"BUY_YES"
+	{
+		"en"		"Yes!"
+		"pt"		"Sim!"
+		"pt_p"		"Sim!"
+		"es"		"¡Sí!"
+		"las"		"¡Sí!"
+	}
+
+	"BUY_NO"
+	{
+		"en"		"No..."
+		"pt"		"Não..."
+		"pt_p"		"Não..."
+		"es"		"No..."
+		"las"		"No..."
+	}
+
+
+	"DEFIBRILLATE_TEAMMATE"
+	{
+		"en"		"Defibrillator used. "
+		"pt"		"Usou o desfibrilador. "
+		"pt_p"		"Usaste o desfibrilhador. "
+		"es"		"Has usado el desfibrilador. "
+		"las"		"Usaste el desfibrilador. "
+	}
+
+	"RESCUED"
+	{
+		"en"		"Rescued someone. "
+		"pt"		"Resgatou um companheiro. "
+		"pt_p"		"Resgataste um companheiro. "
+		"es"		"Has rescatado a un compañero. "
+		"las"		"Rescataste a un compañero. "
+	}
+
+	"CURRENT_POINTS"
+	{
+		"en"		"Current Points: "
+		"pt"		"Pontos Atuais: "
+		"pt_p"		"Pontos Atuais: "
+		"es"		"Puntos actuales: "
+		"las"		"Puntos actuales: "
+	}
+
+	"SHOP_MAIN"
+	{
+		"en"		"Welcome to Shop"
+		"pt"		"Bem-vindo à Loja"
+		"pt_p"		"Bem-vindo à Loja"
+		"es"		"Bienvenido a la Tienda"
+		"las"		"Bienvenido a la Tienda"
+	}
+
+	"ONLY_USED_BY"
+	{
+		"en"		"Only {ORANGE}survivor team {DEFAULT} or {ORANGE}infected team{DEFAULT} is welcome."
+		"pt"		"Apenas o {ORANGE}time dos sobreviventes{DEFAULT} ou o {ORANGE}time dos infectados{DEFAULT} pode usar."
+		"pt_p"		"Apenas a {ORANGE}equipa dos sobreviventes{DEFAULT} ou a {ORANGE}equipa dos infectados{DEFAULT} pode usar."
+		"es"		"Solo el {ORANGE}equipo de supervivientes{DEFAULT} o el {ORANGE}equipo de infectados{DEFAULT} puede usarla."
+		"las"		"Solo el {ORANGE}equipo de sobrevivientes{DEFAULT} o el {ORANGE}equipo de infectados{DEFAULT} puede usarla."
+	}
+
+	"ALL_AMMO_COLORS"
+	{
+		"en"		"all ammo colors"
+		"pt"		"todas as cores de munição"
+		"pt_p"		"todas as cores de munição"
+		"es"		"todos los colores de munición"
+		"las"		"todos los colores de munición"
+	}
+
+	"MENU_SUICIDE"
+	{
+		"en"		"Do you want to die?"
+		"pt"		"Você quer morrer?"
+		"pt_p"		"Queres morrer?"
+		"es"		"¿Quieres morir?"
+		"las"		"¿Quieres morir?"
+	}
+
+	"SUICIDE"
+	{
+		"en"		" suicided."
+		"pt"		" cometeu suicídio."
+		"pt_p"		" suicidou-se."
+		"es"		" se ha suicidado."
+		"las"		" se suicidó."
+	}
+
+	"SUICIDE_YES"
+	{
+		"en"		"Yes!"
+		"pt"		"Sim!"
+		"pt_p"		"Sim!"
+		"es"		"¡Sí!"
+		"las"		"¡Sí!"
+	}
+	"SUICIDE_NO"
+	{
+		"en"		"No..."
+		"pt"		"Não..."
+		"pt_p"		"Não..."
+		"es"		"No..."
+		"las"		"No..."
+	}
+
+	"NOT_ALLOW_SUICIDE"
+	{
+		"en"		"{ORANGE}Suicide{DEFAULT} is disabled."
+		"pt"		"{ORANGE}Suicídio{DEFAULT} está desativado."
+		"pt_p"		"O {ORANGE}Suicídio{DEFAULT} está desativado."
+		"es"		"El {ORANGE}Suicidio{DEFAULT} está desactivado."
+		"las"		"El {ORANGE}Suicidio{DEFAULT} está desactivado."
+	}
+
+	"NO_PRIMARY_WEAPON"
+	{
+		"en"		"You don't have a primary weapon... "
+		"pt"		"Você não tem uma arma primária... "
+		"pt_p"		"Não tens uma arma primária... "
+		"es"		"No tienes un arma principal... "
+		"las"		"No tienes un arma primaria... "
+	}
+	"YOU_ARE_DEAD"
+	{
+		"en"		"Your status seems to bad..."
+		"pt"		"Você está morto ou incapacitado..."
+		"pt_p"		"Estás morto ou incapacitado..."
+		"es"		"Estás muerto o incapacitado..."
+		"las"		"Estás muerto o incapacitado..."
+	}
+	"NO_PERMANENT_ITEM"
+	{
+		"en"		"To use {ORANGE}Special Bag{DEFAULT}, you have to buy at least one {ORANGE}permanent item{GREEN} from {ORANGE}Special Shop{DEFAULT}."
+		"pt"		"Para usar a {ORANGE}Mochila Especial{DEFAULT}, compre pelo menos um {ORANGE}item permanente{GREEN} na {ORANGE}Loja Especial{DEFAULT}."
+		"pt_p"		"Para usar a {ORANGE}Mochila Especial{DEFAULT}, tens de comprar pelo menos um {ORANGE}artigo permanente{GREEN} na {ORANGE}Loja Especial{DEFAULT}."
+		"es"		"Para usar la {ORANGE}Mochila Especial{DEFAULT}, debes comprar al menos un {ORANGE}objeto permanente{GREEN} en la {ORANGE}Tienda Especial{DEFAULT}."
+		"las"		"Para usar la {ORANGE}Mochila Especial{DEFAULT}, debes comprar al menos un {ORANGE}objeto permanente{GREEN} en la {ORANGE}Tienda Especial{DEFAULT}."
+	}
+
+	"NOTIFY_ALL"
+	{
+		"#format"	"{1:N},{2:s},{3:d}"
+		"en"		"{BLUE}{1}{DEFAULT} bought {ORANGE}{2}{DEFAULT}(Cost: {ORANGE}{3}{DEFAULT})."
+		"pt"		"{BLUE}{1}{DEFAULT} comprou {ORANGE}{2}{DEFAULT} (Custo: {ORANGE}{3}{DEFAULT})."
+		"pt_p"		"{BLUE}{1}{DEFAULT} comprou {ORANGE}{2}{DEFAULT} (Custo: {ORANGE}{3}{DEFAULT})."
+		"es"		"{BLUE}{1}{DEFAULT} ha comprado {ORANGE}{2}{DEFAULT} (Coste: {ORANGE}{3}{DEFAULT})."
+		"las"		"{BLUE}{1}{DEFAULT} compró {ORANGE}{2}{DEFAULT} (Costo: {ORANGE}{3}{DEFAULT})."
+	}
+
+	"SHOP_TRANSFER"
+	{
+		"en"		"Points Transfer"
+		"pt"		"Transferir Pontos"
+		"pt_p"		"Transferir Pontos"
+		"es"		"Transferir Puntos"
+		"las"		"Transferir Puntos"
+	}
+
+	"FAILED_TO_TRANSFER"
+	{
+		"#format"	"{1:N},{2:d},{3:d},{4:d}"
+		"en"		"Failed! Points balance is not enough to transfer. (Transfer: {ORANGE}{2}{DEFAULT}+{ORANGE}{3}{DEFAULT}, Balance: {GREEN}{4}{DEFAULT})."
+		"pt"		"Falhou! Pontos insuficientes para transferir. (Transferência: {ORANGE}{2}{DEFAULT}+{ORANGE}{3}{DEFAULT}, Saldo: {GREEN}{4}{DEFAULT})."
+		"pt_p"		"Falhou! Saldo insuficiente para transferir. (Transferência: {ORANGE}{2}{DEFAULT}+{ORANGE}{3}{DEFAULT}, Saldo: {GREEN}{4}{DEFAULT})."
+		"es"		"¡Error! Saldo insuficiente para transferir. (Transferencia: {ORANGE}{2}{DEFAULT}+{ORANGE}{3}{DEFAULT}, Saldo: {GREEN}{4}{DEFAULT})."
+		"las"		"¡Error! Saldo insuficiente para transferir. (Transferencia: {ORANGE}{2}{DEFAULT}+{ORANGE}{3}{DEFAULT}, Saldo: {GREEN}{4}{DEFAULT})."
+	}
+
+	"TRANSFERRED_ALL"
+	{
+		"#format"	"{1:N},{2:d},{3:N},{4:d}"
+		"en"		"{BLUE}{1}{DEFAULT} transferred {GREEN}{2}{DEFAULT} points to {BLUE}{3}{DEFAULT}. (Handling fee: {ORANGE}{4}{DEFAULT})"
+		"pt"		"{BLUE}{1}{DEFAULT} transferiu {GREEN}{2}{DEFAULT} pontos para {BLUE}{3}{DEFAULT}. (Taxa: {ORANGE}{4}{DEFAULT})"
+		"pt_p"		"{BLUE}{1}{DEFAULT} transferiu {GREEN}{2}{DEFAULT} pontos para {BLUE}{3}{DEFAULT}. (Comissão: {ORANGE}{4}{DEFAULT})"
+		"es"		"{BLUE}{1}{DEFAULT} ha transferido {GREEN}{2}{DEFAULT} puntos a {BLUE}{3}{DEFAULT}. (Comisión: {ORANGE}{4}{DEFAULT})"
+		"las"		"{BLUE}{1}{DEFAULT} transfirió {GREEN}{2}{DEFAULT} puntos a {BLUE}{3}{DEFAULT}. (Comisión: {ORANGE}{4}{DEFAULT})"
+	}
+
+	"TRANSFERRED_TO"
+	{
+		"#format"	"{1:N},{2:d},{3:d}"
+		"en"		"{BLUE}You{DEFAULT} transferred {GREEN}{2}{DEFAULT} points to {BLUE}{1}{DEFAULT}. (Handling fee charged: {ORANGE}{3}{DEFAULT})"
+		"pt"		"{BLUE}Você{DEFAULT} transferiu {GREEN}{2}{DEFAULT} pontos para {BLUE}{1}{DEFAULT}. (Taxa cobrada: {ORANGE}{3}{DEFAULT})"
+		"pt_p"		"{BLUE}Tu{DEFAULT} transferiste {GREEN}{2}{DEFAULT} pontos para {BLUE}{1}{DEFAULT}. (Comissão cobrada: {ORANGE}{3}{DEFAULT})"
+		"es"		"{BLUE}Has{DEFAULT} transferido {GREEN}{2}{DEFAULT} puntos a {BLUE}{1}{DEFAULT}. (Comisión cobrada: {ORANGE}{3}{DEFAULT})"
+		"las"		"{BLUE}Transferiste{DEFAULT} {GREEN}{2}{DEFAULT} puntos a {BLUE}{1}{DEFAULT}. (Comisión cobrada: {ORANGE}{3}{DEFAULT})"
+	}
+
+	"TRANSFERRED"
+	{
+		"#format"	"{1:N},{2:d}"
+		"en"		"{BLUE}{1}{DEFAULT} transferred {GREEN}{2}{DEFAULT} points to {BLUE}you{DEFAULT}."
+		"pt"		"{BLUE}{1}{DEFAULT} transferiu {GREEN}{2}{DEFAULT} pontos para {BLUE}você{DEFAULT}."
+		"pt_p"		"{BLUE}{1}{DEFAULT} transferiu {GREEN}{2}{DEFAULT} pontos para {BLUE}ti{DEFAULT}."
+		"es"		"{BLUE}{1}{DEFAULT} te ha transferido {GREEN}{2}{DEFAULT} puntos a {BLUE}ti{DEFAULT}."
+		"las"		"{BLUE}{1}{DEFAULT} te transfirió {GREEN}{2}{DEFAULT} puntos a {BLUE}ti{DEFAULT}."
+	}
+
+	"USER_MISMATCH"
+	{
+		"en"		"User mismatch... Please try again."
+		"pt"		"Jogador não encontrado... Tente novamente."
+		"pt_p"		"Jogador não encontrado... Tenta novamente."
+		"es"		"Jugador no encontrado... Inténtalo de nuevo."
+		"las"		"Jugador no encontrado... Inténtalo de nuevo."
+	}
+
+	"YES"
+	{
+		"en"		"Yes"
+		"pt"		"Sim"
+		"pt_p"		"Sim"
+		"es"		"Sí"
+		"las"		"Sí"
+	}
+
+	"NO"
+	{
+		"en"		"No"
+		"pt"		"Não"
+		"pt_p"		"Não"
+		"es"		"No"
+		"las"		"No"
+	}
+
+	"MENU_TITLE_TRANSFER_POINT"
+	{
+		"#format"	"{1:d}"
+		"en"		"Transfer {1} points to:"
+		"pt"		"Transferir {1} pontos para:"
+		"pt_p"		"Transferir {1} pontos para:"
+		"es"		"Transferir {1} puntos a:"
+		"las"		"Transferir {1} puntos a:"
+	}
+
+	"HANDLING_FEE"
+	{
+		"en"		"Handing Fee: "
+		"pt"		"Taxa de Transferência: "
+		"pt_p"		"Comissão de Transferência: "
+		"es"		"Comisión de transferencia: "
+		"las"		"Comisión de transferencia: "
+	}
+
+	"AFTER_TRANSFERRED_BALANCE"
+	{
+		"en"		"Balance After Transferring: "
+		"pt"		"Saldo Após Transferência: "
+		"pt_p"		"Saldo Após Transferência: "
+		"es"		"Saldo tras la transferencia: "
+		"las"		"Saldo después de transferir: "
+	}
+
+	"KILLED_SURVIVOR"
+	{
+		"en"		"Killed {ORANGE}Survivor{DEFAULT}! "
+		"pt"		"Matou um {ORANGE}Sobrevivente{DEFAULT}! "
+		"pt_p"		"Mataste um {ORANGE}Sobrevivente{DEFAULT}! "
+		"es"		"¡Has matado a un {ORANGE}Superviviente{DEFAULT}! "
+		"las"		"¡Mataste a un {ORANGE}Sobreviviente{DEFAULT}! "
+	}
+
+	"INCAPACITATE_SURVIVOR"
+	{
+		"en"		"Incapacitate a survivor. "
+		"pt"		"Incapacitou um sobrevivente. "
+		"pt_p"		"Incapacitaste um sobrevivente. "
+		"es"		"Has incapacitado a un superviviente. "
+		"las"		"Incapacitaste a un sobreviviente. "
+	}
+
+	"PULLED_SURVIVOR"
+	{
+		"en"		"Pulled a survivor. "
+		"pt"		"Puxou um sobrevivente. "
+		"pt_p"		"Puxaste um sobrevivente. "
+		"es"		"Has atrapado a un superviviente. "
+		"las"		"Jalaste a un sobreviviente. "
+	}
+
+	"POUNCED_SURVIVOR"
+	{
+		"en"		"Pounced a survivor. "
+		"pt"		"Pulou em um sobrevivente. "
+		"pt_p"		"Saltaste sobre um sobrevivente. "
+		"es"		"Has saltado sobre un superviviente. "
+		"las"		"Saltaste sobre un sobreviviente. "
+	}
+
+	"TAGGED_SURVIVOR"
+	{
+		"en"		"Tagged a survivor. "
+		"pt"		"Vomitou em um sobrevivente. "
+		"pt_p"		"Vomitaste sobre um sobrevivente. "
+		"es"		"Has vomitado sobre un superviviente. "
+		"las"		"Vomitaste sobre un sobreviviente. "
+	}
+
+	"CHARGED_SURVIVOR"
+	{
+		"en"		"Charged a survivor. "
+		"pt"		"Atingiu um sobrevivente com investida. "
+		"pt_p"		"Atingiste um sobrevivente com investida. "
+		"es"		"Has embestido a un superviviente. "
+		"las"		"Embestiste a un sobreviviente. "
+	}
+
+	"COLLATERAL_DAMAGE"
+	{
+		"en"		"Collateral damage!!! "
+		"pt"		"Dano colateral!!! "
+		"pt_p"		"Dano colateral!!! "
+		"es"		"¡¡¡Daño colateral!!! "
+		"las"		"¡¡¡Daño colateral!!! "
+	}
+
+	"RODE_SURVIVOR"
+	{
+		"en"		"Rode a survivor!!! "
+		"pt"		"Montou em um sobrevivente!!! "
+		"pt_p"		"Montaste num sobrevivente!!! "
+		"es"		"¡¡¡Has montado a un superviviente!!! "
+		"las"		"¡¡¡Montaste a un sobreviviente!!! "
+	}
+
+	"BATH_DAMAGE"
+	{
+		"en"		"Bath Damage! "
+		"pt"		"Dano com ácido! "
+		"pt_p"		"Dano com ácido! "
+		"es"		"¡Daño con ácido! "
+		"las"		"¡Daño con ácido! "
+	}
+
+	"MULTIPLE_DAMAGE"
+	{
+		"en"		"Multiple Damage! "
+		"pt"		"Dano múltiplo! "
+		"pt_p"		"Dano múltiplo! "
+		"es"		"¡Daño múltiple! "
+		"las"		"¡Daño múltiple! "
+	}
+
+	"INVALID_ITEM"
+	{
+		"#format"	"{1:s}"
+		"en"		"{ORANGE}{1}{DEFAULT} is an invalid item."
+		"pt"		"{ORANGE}{1}{DEFAULT} é um item inválido."
+		"pt_p"		"{ORANGE}{1}{DEFAULT} é um artigo inválido."
+		"es"		"{ORANGE}{1}{DEFAULT} es un objeto no válido."
+		"las"		"{ORANGE}{1}{DEFAULT} es un objeto inválido."
+	}
+
+	"YOU_ARE_ALIVE"
+	{
+		"en"		"To respawn, you need to die first."
+		"pt"		"Para renascer, você precisa estar morto primeiro."
+		"pt_p"		"Para renascer, precisas de estar morto primeiro."
+		"es"		"Para reaparecer, primero tienes que morir."
+		"las"		"Para reaparecer, primero debes morir."
+	}
+
+	"HELP"
+	{
+		"en"		"Item points can be earned by performing acts of teamwork. Type !buy to spend them, and !points to find out how many you have."
+		"pt"		"Você ganha pontos ajudando a equipe. Digite !buy para gastá-los e !points para ver quantos pontos você tem."
+		"pt_p"		"Ganhas pontos ao ajudar a equipa. Escreve !buy para os gastar e !points para ver quantos pontos tens."
+		"es"		"Consigues puntos ayudando al equipo. Escribe !buy para gastarlos y !points para ver cuántos puntos tienes."
+		"las"		"Ganas puntos ayudando al equipo. Escribe !buy para gastarlos y !points para ver cuántos puntos tienes."
+	}
+
+	"UP_TO_LIMIT"
+	{
+		"#format"	"{1:s}"
+		"en"		"Failed. The amount of {ORANGE}{1}{DEFAULT} reached the upper limit."
+		"pt"		"Falhou. A quantidade de {ORANGE}{1}{DEFAULT} atingiu o limite máximo."
+		"pt_p"		"Falhou. A quantidade de {ORANGE}{1}{DEFAULT} atingiu o limite máximo."
+		"es"		"Error. La cantidad de {ORANGE}{1}{DEFAULT} ha alcanzado el límite máximo."
+		"las"		"Error. La cantidad de {ORANGE}{1}{DEFAULT} alcanzó el límite máximo."
+	}
+
+	"SHOP_AIRSTRIKE"
+	{
+		"en"		"Airstrike Shop"
+		"pt"		"Loja de Ataque Aéreo"
+		"pt_p"		"Loja de Ataque Aéreo"
+		"es"		"Tienda de Ataque Aéreo"
+		"las"		"Tienda de Ataque Aéreo"
+	}
+
+	"SUPER_QING_GONG_ACTIVE"
+	{
+		"en"		"Super Qing Gong"
+		"pt"		"Super Qing Gong"
+		"pt_p"		"Super Qing Gong"
+		"es"		"Super Qing Gong"
+		"las"		"Super Qing Gong"
+	}
+
+	"QING_GONG_ACTIVE"
+	{
+		"en"		"Qing Gong"
+		"pt"		"Qing Gong"
+		"pt_p"		"Qing Gong"
+		"es"		"Qing Gong"
+		"las"		"Qing Gong"
+	}
+
+	"QING_GONG"
+	{
+		"en"		"Qing Gong Scroll"
+		"pt"		"Pergaminho Qing Gong"
+		"pt_p"		"Pergaminho Qing Gong"
+		"es"		"Pergamino Qing Gong"
+		"las"		"Pergamino Qing Gong"
+	}
+
+	"WHEN_SF_IS_ON"
+	{
+		"#format"   "{1:s},{2:s}"
+		"en"		"When {ORANGE}{1}{DEFAULT} is {GREEN}on{DEFAULT}, {ORANGE}{2}{DEFAULT} will be {ORANGE}off{DEFAULT} automatically."
+		"pt"		"Quando {ORANGE}{1}{DEFAULT} estiver {GREEN}ativado{DEFAULT}, {ORANGE}{2}{DEFAULT} será {ORANGE}desativado{DEFAULT} automaticamente."
+		"pt_p"		"Quando {ORANGE}{1}{DEFAULT} estiver {GREEN}ativado{DEFAULT}, {ORANGE}{2}{DEFAULT} será {ORANGE}desativado{DEFAULT} automaticamente."
+		"es"		"Cuando {ORANGE}{1}{DEFAULT} esté {GREEN}activado{DEFAULT}, {ORANGE}{2}{DEFAULT} se {ORANGE}desactivará{DEFAULT} automáticamente."
+		"las"		"Cuando {ORANGE}{1}{DEFAULT} esté {GREEN}activado{DEFAULT}, {ORANGE}{2}{DEFAULT} se {ORANGE}desactivará{DEFAULT} automáticamente."
+	}
+
+	"AUTO_BHOP_TUT"
+	{
+		"en"		"Pressing {ORANGE}JUMP{DEFAULT} to active {ORANGE}Auto Bunny Hop{DEFAULT}."
+		"pt"		"Segure {ORANGE}PULAR{DEFAULT} para ativar o {ORANGE}Auto Bunny Hop{DEFAULT}."
+		"pt_p"		"Mantém premido {ORANGE}SALTAR{DEFAULT} para ativar o {ORANGE}Auto Bunny Hop{DEFAULT}."
+		"es"		"Mantén pulsado {ORANGE}SALTAR{DEFAULT} para activar {ORANGE}Auto Bunny Hop{DEFAULT}."
+		"las"		"Mantén presionado {ORANGE}SALTAR{DEFAULT} para activar {ORANGE}Auto Bunny Hop{DEFAULT}."
+	}
+
+	"QING_GONG_TUT"
+	{
+		"en"		"Pressing {ORANGE}DUCK /+ DOUBLE JUMP{DEFAULT} to active {ORANGE}Qing Gong{DEFAULT}."
+		"pt"		"Pressione {ORANGE}AGACHAR + PULO DUPLO{DEFAULT} para ativar o {ORANGE}Qing Gong{DEFAULT}."
+		"pt_p"		"Prime {ORANGE}AGACHAR + SALTO DUPLO{DEFAULT} para ativar o {ORANGE}Qing Gong{DEFAULT}."
+		"es"		"Pulsa {ORANGE}AGACHARSE + DOBLE SALTO{DEFAULT} para activar {ORANGE}Qing Gong{DEFAULT}."
+		"las"		"Presiona {ORANGE}AGACHARSE + DOBLE SALTO{DEFAULT} para activar {ORANGE}Qing Gong{DEFAULT}."
+	}
+
+	"NO_GUN_TO_ACTIVE"
+	{
+		"#format"   "{1:s}"
+		"en"		"You don't have any gun, {ORANGE}{1}{DEFAULT} will be active after you pick up a gun."
+		"pt"		"Você não tem nenhuma arma, {ORANGE}{1}{DEFAULT} será ativado quando você pegar uma arma."
+		"pt_p"		"Não tens nenhuma arma, {ORANGE}{1}{DEFAULT} será ativado quando apanhares uma arma."
+		"es"		"No tienes ningún arma, {ORANGE}{1}{DEFAULT} se activará cuando cojas una."
+		"las"		"No tienes ningún arma, {ORANGE}{1}{DEFAULT} se activará cuando recojas una."
+	}
+}

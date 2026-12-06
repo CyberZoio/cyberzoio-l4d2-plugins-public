@@ -1,0 +1,83 @@
+"Phrases"
+{
+	"Rush_Slowdown"
+	{
+		"en"	"{orange}[Anti Rush] {green}Stop rushing, {orange}too far {green}from Survivors, {orange}move back {green}toward them."
+		"pt"	"{orange}[Anti Rush] {green}Pare de rushar, {orange}muito longe {green}dos Sobreviventes, {orange}volte {green}para perto deles."
+		"pt_p"	"{orange}[Anti Rush] {green}Para de avançar à pressa, {orange}demasiado longe {green}dos Sobreviventes, {orange}recua {green}em direção a eles."
+		"es"	"{orange}[Anti Rush] {green}Deja de adelantarte, {orange}demasiado lejos {green}de los Supervivientes, {orange}retrocede {green}hacia ellos."
+		"las"	"{orange}[Anti Rush] {green}Deja de rushear, {orange}demasiado lejos {green}de los Sobrevivientes, {orange}regresa {green}hacia ellos."
+	}
+
+	"Rush_Ahead"
+	{
+		"en"	"{orange}[Anti Rush] {green}You're {orange}too far ahead {green}of Survivors, teleporting back."
+		"pt"	"{orange}[Anti Rush] {green}Você está {orange}muito à frente {green}dos Sobreviventes, teleportando de volta."
+		"pt_p"	"{orange}[Anti Rush] {green}Estás {orange}demasiado à frente {green}dos Sobreviventes, a teletransportar de volta."
+		"es"	"{orange}[Anti Rush] {green}Estás {orange}demasiado adelantado {green}de los Supervivientes, teletransportándote atrás."
+		"las"	"{orange}[Anti Rush] {green}Estás {orange}demasiado adelante {green}de los Sobrevivientes, teletransportándote de vuelta."
+	}
+
+	"Rush_Behind"
+	{
+		"en"	"{orange}[Anti Rush] {green}You're {orange}too far behind {green}Survivors, teleporting forward."
+		"pt"	"{orange}[Anti Rush] {green}Você está {orange}muito atrás {green}dos Sobreviventes, teleportando para frente."
+		"pt_p"	"{orange}[Anti Rush] {green}Estás {orange}demasiado atrás {green}dos Sobreviventes, a teletransportar para a frente."
+		"es"	"{orange}[Anti Rush] {green}Estás {orange}demasiado rezagado {green}de los Supervivientes, teletransportándote adelante."
+		"las"	"{orange}[Anti Rush] {green}Estás {orange}demasiado atrás {green}de los Sobrevivientes, teletransportándote adelante."
+	}
+
+	"Rush_Health"
+	{
+		"en"	"{orange}[Anti Rush] {green}You're {orange}too far ahead {green}of Survivors, {orange}move back {green}or lose health."
+		"pt"	"{orange}[Anti Rush] {green}Você está {orange}muito à frente {green}dos Sobreviventes, {orange}volte {green}ou perderá vida."
+		"pt_p"	"{orange}[Anti Rush] {green}Estás {orange}demasiado à frente {green}dos Sobreviventes, {orange}recua {green}ou perderás vida."
+		"es"	"{orange}[Anti Rush] {green}Estás {orange}demasiado adelantado {green}de los Supervivientes, {orange}retrocede {green}o perderás salud."
+		"las"	"{orange}[Anti Rush] {green}Estás {orange}demasiado adelante {green}de los Sobrevivientes, {orange}regresa {green}o perderás salud."
+	}
+
+	"Warn_Slowdown"
+	{
+		"en"	"{orange}[Anti Rush] {green}You're moving {orange}too far ahead {green}of Survivors, {orange}move back {green}or be slowed down."
+		"pt"	"{orange}[Anti Rush] {green}Você está indo {orange}muito à frente {green}dos Sobreviventes, {orange}volte {green}ou ficará mais lento."
+		"pt_p"	"{orange}[Anti Rush] {green}Estás a avançar {orange}demasiado à frente {green}dos Sobreviventes, {orange}recua {green}ou ficarás mais lento."
+		"es"	"{orange}[Anti Rush] {green}Te estás alejando {orange}demasiado por delante {green}de los Supervivientes, {orange}retrocede {green}o serás ralentizado."
+		"las"	"{orange}[Anti Rush] {green}Te estás yendo {orange}demasiado adelante {green}de los Sobrevivientes, {orange}regresa {green}o serás ralentizado."
+	}
+
+	"Warn_Ahead"
+	{
+		"en"	"{orange}[Anti Rush] {green}You're moving {orange}too far ahead {green}of Survivors, {orange}move back {green}or be teleported."
+		"pt"	"{orange}[Anti Rush] {green}Você está indo {orange}muito à frente {green}dos Sobreviventes, {orange}volte {green}ou será teleportado."
+		"pt_p"	"{orange}[Anti Rush] {green}Estás a avançar {orange}demasiado à frente {green}dos Sobreviventes, {orange}recua {green}ou serás teletransportado."
+		"es"	"{orange}[Anti Rush] {green}Te estás alejando {orange}demasiado por delante {green}de los Supervivientes, {orange}retrocede {green}o serás teletransportado."
+		"las"	"{orange}[Anti Rush] {green}Te estás yendo {orange}demasiado adelante {green}de los Sobrevivientes, {orange}regresa {green}o serás teletransportado."
+	}
+
+	"Warn_Behind"
+	{
+		"en"	"{orange}[Anti Rush] {green}You're falling {orange}too far behind {green}Survivors, {orange}move forward {green}or be teleported."
+		"pt"	"{orange}[Anti Rush] {green}Você está ficando {orange}muito atrás {green}dos Sobreviventes, {orange}avance {green}ou será teleportado."
+		"pt_p"	"{orange}[Anti Rush] {green}Estás a ficar {orange}demasiado atrás {green}dos Sobreviventes, {orange}avança {green}ou serás teletransportado."
+		"es"	"{orange}[Anti Rush] {green}Te estás quedando {orange}demasiado rezagado {green}de los Supervivientes, {orange}avanza {green}o serás teletransportado."
+		"las"	"{orange}[Anti Rush] {green}Te estás quedando {orange}demasiado atrás {green}de los Sobrevivientes, {orange}avanza {green}o serás teletransportado."
+	}
+
+	"Warn_Health"
+	{
+		"en"	"{orange}[Anti Rush] {green}You're moving {orange}too far ahead {green}of Survivors, {orange}move back {green}or lose health."
+		"pt"	"{orange}[Anti Rush] {green}Você está indo {orange}muito à frente {green}dos Sobreviventes, {orange}volte {green}ou perderá vida."
+		"pt_p"	"{orange}[Anti Rush] {green}Estás a avançar {orange}demasiado à frente {green}dos Sobreviventes, {orange}recua {green}ou perderás vida."
+		"es"	"{orange}[Anti Rush] {green}Te estás alejando {orange}demasiado por delante {green}de los Supervivientes, {orange}retrocede {green}o perderás salud."
+		"las"	"{orange}[Anti Rush] {green}Te estás yendo {orange}demasiado adelante {green}de los Sobrevivientes, {orange}regresa {green}o perderás salud."
+	}
+
+	"Warn_Health2"
+	{
+		"en"	"{orange}[Anti Rush] {green}You're moving {orange}too far behind {green}Survivors, {orange}move forward {green}or lose health."
+		"pt"	"{orange}[Anti Rush] {green}Você está ficando {orange}muito atrás {green}dos Sobreviventes, {orange}avance {green}ou perderá vida."
+		"pt_p"	"{orange}[Anti Rush] {green}Estás a ficar {orange}demasiado atrás {green}dos Sobreviventes, {orange}avança {green}ou perderás vida."
+		"es"	"{orange}[Anti Rush] {green}Te estás quedando {orange}demasiado rezagado {green}de los Supervivientes, {orange}avanza {green}o perderás salud."
+		"las"	"{orange}[Anti Rush] {green}Te estás quedando {orange}demasiado atrás {green}de los Sobrevivientes, {orange}avanza {green}o perderás salud."
+	}
+}

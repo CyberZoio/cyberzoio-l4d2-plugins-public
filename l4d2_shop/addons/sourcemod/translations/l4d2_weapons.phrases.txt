@@ -1,0 +1,516 @@
+"Phrases"
+{
+
+	"smg"
+	{
+		"en"		"IMI Uzi SMG"
+		"pt"		"Submetralhadora Uzi"
+		"pt_p"		"Submetralhadora Uzi"
+		"es"		"Subfusil Uzi"
+		"las"		"Subfusil Uzi"
+	}
+	"smg_silenced"
+	{
+		"en"		"MAC-10 Silenced SMG"
+		"pt"		"Submetralhadora Silenciada (MAC-10)"
+		"pt_p"		"Submetralhadora Silenciada (MAC-10)"
+		"es"		"Subfusil con Silenciador (MAC-10)"
+		"las"		"Subfusil con Silenciador (MAC-10)"
+	}
+	"smg_mp5"
+	{
+		"en"		"H&K MP5"
+		"pt"		"H&K MP5"
+		"pt_p"		"H&K MP5"
+		"es"		"H&K MP5"
+		"las"		"H&K MP5"
+	}
+
+
+	"rifle"
+	{
+		"en"		"M16A2"
+		"pt"		"M16A2"
+		"pt_p"		"M16A2"
+		"es"		"M16A2"
+		"las"		"M16A2"
+	}
+	"rifle_desert"
+	{
+		"en"		"FN SCAR-L"
+		"pt"		"FN SCAR-L"
+		"pt_p"		"FN SCAR-L"
+		"es"		"FN SCAR-L"
+		"las"		"FN SCAR-L"
+	}
+	"rifle_ak47"
+	{
+		"en"		"AK-47"
+		"pt"		"AK-47"
+		"pt_p"		"AK-47"
+		"es"		"AK-47"
+		"las"		"AK-47"
+	}
+	"rifle_sg552"
+	{
+		"en"		"SG552"
+		"pt"		"SG552"
+		"pt_p"		"SG552"
+		"es"		"SG552"
+		"las"		"SG552"
+	}
+	"rifle_m60"
+	{
+		"en"		"M60"
+		"pt"		"M60"
+		"pt_p"		"M60"
+		"es"		"M60"
+		"las"		"M60"
+	}
+
+	"hunting_rifle"
+	{
+		"en"		"Hunting Rifle"
+		"pt"		"Rifle de Caça"
+		"pt_p"		"Espingarda de Caça"
+		"es"		"Rifle de Caza"
+		"las"		"Rifle de Caza"
+	}
+	"sniper_military"
+	{
+		"en"		"Sniper Rifle"
+		"pt"		"Rifle Sniper Militar"
+		"pt_p"		"Espingarda de Precisão Militar"
+		"es"		"Rifle de Francotirador Militar"
+		"las"		"Rifle de Francotirador Militar"
+	}
+	"sniper_awp"
+	{
+		"en"		"AWP"
+		"pt"		"AWP"
+		"pt_p"		"AWP"
+		"es"		"AWP"
+		"las"		"AWP"
+	}
+	"sniper_scout"
+	{
+		"en"		"Scout"
+		"pt"		"Scout"
+		"pt_p"		"Scout"
+		"es"		"Scout"
+		"las"		"Scout"
+	}
+	
+
+	"pumpshotgun"
+	{
+		"en"		"Pump Shotgun"
+		"pt"		"Escopeta Pump"
+		"pt_p"		"Caçadeira Pump"
+		"es"		"Escopeta Corredera"
+		"las"		"Escopeta de Bombeo"
+	}
+	"shotgun_chrome"
+	{
+		"en"		"Chrome Shotgun"
+		"pt"		"Escopeta Cromada"
+		"pt_p"		"Caçadeira Cromada"
+		"es"		"Escopeta Cromada"
+		"las"		"Escopeta Cromada"
+	}
+	"autoshotgun"
+	{
+		"en"		"Auto Shotgun"
+		"pt"		"Escopeta Automática"
+		"pt_p"		"Caçadeira Automática"
+		"es"		"Escopeta Automática"
+		"las"		"Escopeta Automática"
+	}
+	"shotgun_spas"
+	{
+		"en"		"Spas Shotgun"
+		"pt"		"Escopeta SPAS-12"
+		"pt_p"		"Caçadeira SPAS-12"
+		"es"		"Escopeta SPAS-12"
+		"las"		"Escopeta SPAS-12"
+	}
+
+
+	"pistol"
+	{
+		"en"		"Pistol"
+		"pt"		"Pistola"
+		"pt_p"		"Pistola"
+		"es"		"Pistola"
+		"las"		"Pistola"
+	}
+	"pistol_magnum"
+	{
+		"en"		"Magnum"
+		"pt"		"Magnum"
+		"pt_p"		"Magnum"
+		"es"		"Magnum"
+		"las"		"Magnum"
+	}
+	"grenade_launcher"
+	{
+		"en"		"M79 Grenade Launcher"
+		"pt"		"Lança-Granadas M79"
+		"pt_p"		"Lança-Granadas M79"
+		"es"		"Lanzagranadas M79"
+		"las"		"Lanzagranadas M79"
+	}
+
+
+	"katana"
+	{
+		"en"		"Katana"
+		"pt"		"Katana"
+		"pt_p"		"Katana"
+		"es"		"Katana"
+		"las"		"Katana"
+	}
+	"fireaxe"
+	{
+		"en"		"Fire Axe"
+		"pt"		"Machado de Bombeiro"
+		"pt_p"		"Machado de Bombeiro"
+		"es"		"Hacha de Bombero"
+		"las"		"Hacha de Bomberos"
+	}
+	"chainsaw"
+	{
+		"en"		"Chainsaw"
+		"pt"		"Motosserra"
+		"pt_p"		"Motosserra"
+		"es"		"Motosierra"
+		"las"		"Motosierra"
+	}
+	"baseball_bat"
+	{
+		"en"		"Baseball Bat"
+		"pt"		"Taco de Beisebol"
+		"pt_p"		"Taco de Basebol"
+		"es"		"Bate de Béisbol"
+		"las"		"Bate de Béisbol"
+	}
+	"electric_guitar"
+	{
+		"en"		"Guitar"
+		"pt"		"Guitarra"
+		"pt_p"		"Guitarra Elétrica"
+		"es"		"Guitarra Eléctrica"
+		"las"		"Guitarra Eléctrica"
+	}
+	"tonfa"
+	{
+		"en"		"Police Paton"
+		"pt"		"Cassetete Policial"
+		"pt_p"		"Bastão Policial"
+		"es"		"Porra Policial"
+		"las"		"Macana Policial"
+	}
+	"machete"
+	{
+		"en"		"Machete"
+		"pt"		"Facão"
+		"pt_p"		"Machete"
+		"es"		"Machete"
+		"las"		"Machete"
+	}
+	"cricket_bat"
+	{
+		"en"		"Cricket Bat"
+		"pt"		"Taco de Críquete"
+		"pt_p"		"Taco de Críquete"
+		"es"		"Bate de Críquet"
+		"las"		"Bate de Críquet"
+	}
+	"frying_pan"
+	{
+		"en"		"Frying Pan"
+		"pt"		"Frigideira"
+		"pt_p"		"Frigideira"
+		"es"		"Sartén"
+		"las"		"Sartén"
+	}
+	"crowbar"
+	{
+		"en"		"Crowbar"
+		"pt"		"Pé de Cabra"
+		"pt_p"		"Pé de Cabra"
+		"es"		"Palanqueta"
+		"las"		"Palanca"
+	}
+	"knife"
+	{
+		"en"		"CS Knife"
+		"pt"		"Faca do CS"
+		"pt_p"		"Faca do CS"
+		"es"		"Cuchillo de CS"
+		"las"		"Cuchillo de CS"
+	}
+	"flamethrower"
+	{
+		"en"		"Flamethrower"
+		"pt"		"Lança-Chamas"
+		"pt_p"		"Lança-Chamas"
+		"es"		"Lanzallamas"
+		"las"		"Lanzallamas"
+	}
+	"pitchfork"
+	{
+		"en"		"Pitchfork"
+		"pt"		"Forcado"
+		"pt_p"		"Forquilha"
+		"es"		"Horca"
+		"las"		"Horca"
+	}
+	"shovel"
+	{
+		"en"		"Shovel"
+		"pt"		"Pá"
+		"pt_p"		"Pá"
+		"es"		"Pala"
+		"las"		"Pala"
+	}
+	"golfclub"
+	{
+		"en"		"Golf Club"
+		"pt"		"Taco de Golfe"
+		"pt_p"		"Taco de Golfe"
+		"es"		"Palo de Golf"
+		"las"		"Palo de Golf"
+	}
+
+
+	"pipe_bomb"
+	{
+		"en"		"Pipe Bomb"
+		"pt"		"Bomba Caseira (Pipe Bomb)"
+		"pt_p"		"Bomba Caseira (Pipe Bomb)"
+		"es"		"Bomba Casera (Pipe Bomb)"
+		"las"		"Bomba Casera (Pipe Bomb)"
+	}
+	"molotov"
+	{
+		"en"		"Molotov"
+		"pt"		"Coquetel Molotov"
+		"pt_p"		"Cocktail Molotov"
+		"es"		"Cóctel Molotov"
+		"las"		"Cóctel Molotov"
+	}
+	"vomitjar"
+	{
+		"en"		"Vomitjar"
+		"pt"		"Bomba de Bile"
+		"pt_p"		"Frasco de Bílis"
+		"es"		"Frasco de Bilis"
+		"las"		"Frasco de Bilis"
+	}
+	"gascan"
+	{
+		"en"		"Gas Can"
+		"pt"		"Galão de Gasolina"
+		"pt_p"		"Bidão de Gasolina"
+		"es"		"Bidón de Gasolina"
+		"las"		"Bidón de Gasolina"
+	}
+	"propanetank"
+	{
+		"en"		"Propane Tank"
+		"pt"		"Botijão de Gás"
+		"pt_p"		"Botija de Gás"
+		"es"		"Bombona de Propano"
+		"las"		"Tanque de Propano"
+	}
+	"fireworkcrate"
+	{
+		"en"		"Firework Crate"
+		"pt"		"Caixa de Fogos de Artifício"
+		"pt_p"		"Caixa de Fogo de Artifício"
+		"es"		"Caja de Fuegos Artificiales"
+		"las"		"Caja de Fuegos Artificiales"
+	}
+	"oxygentank"
+	{
+		"en"		"Oxygen Tank"
+		"pt"		"Cilindro de Oxigênio"
+		"pt_p"		"Botija de Oxigénio"
+		"es"		"Bombona de Oxígeno"
+		"las"		"Tanque de Oxígeno"
+	}
+
+	"laser_sight"
+	{
+		"en"		"Laser Sight"
+		"pt"		"Mira a Laser"
+		"pt_p"		"Mira a Laser"
+		"es"		"Mira Láser"
+		"las"		"Mira Láser"
+	}
+	"explosive_ammo"
+	{
+		"en"		"Explosive Ammo"
+		"pt"		"Munição Explosiva"
+		"pt_p"		"Munição Explosiva"
+		"es"		"Munición Explosiva"
+		"las"		"Munición Explosiva"
+	}
+	"upgradepack_explosive"
+	{
+		"en"		"Explosive Ammo Pack"
+		"pt"		"Caixa de Munição Explosiva"
+		"pt_p"		"Caixa de Munição Explosiva"
+		"es"		"Caja de Munición Explosiva"
+		"las"		"Caja de Munición Explosiva"
+	}
+	"incendiary_ammo"
+	{
+		"en"		"Incendiary Ammo"
+		"pt"		"Munição Incendiária"
+		"pt_p"		"Munição Incendiária"
+		"es"		"Munición Incendiaria"
+		"las"		"Munición Incendiaria"
+	}
+	"upgradepack_incendiary"
+	{
+		"en"		"Incendiary Ammo Pack"
+		"pt"		"Caixa de Munição Incendiária"
+		"pt_p"		"Caixa de Munição Incendiária"
+		"es"		"Caja de Munición Incendiaria"
+		"las"		"Caja de Munición Incendiaria"
+	}
+
+
+	"first_aid_kit"
+	{
+		"en"		"First-Aid Kit"
+		"pt"		"Kit Médico"
+		"pt_p"		"Kit de Primeiros Socorros"
+		"es"		"Botiquín"
+		"las"		"Botiquín"
+	}
+	"adrenaline"
+	{
+		"en"		"Adrenaline"
+		"pt"		"Adrenalina"
+		"pt_p"		"Adrenalina"
+		"es"		"Adrenalina"
+		"las"		"Adrenalina"
+	}
+	"pain_pills"
+	{
+		"en"		"Pain Pills"
+		"pt"		"Analgésicos (Pílulas)"
+		"pt_p"		"Analgésicos (Comprimidos)"
+		"es"		"Analgésicos (Pastillas)"
+		"las"		"Analgésicos (Píldoras)"
+	}
+	"defibrillator"
+	{
+		"en"		"Defibrillator"
+		"pt"		"Desfibrilador"
+		"pt_p"		"Desfibrilhador"
+		"es"		"Desfibrilador"
+		"las"		"Desfibrilador"
+	}
+
+	"cola_bottles"
+	{
+		"en"		"Cola"
+		"pt"		"Refrigerantes (Cola)"
+		"pt_p"		"Refrigerantes (Cola)"
+		"es"		"Refrescos (Cola)"
+		"las"		"Refrescos (Cola)"
+	}
+	"gnome"
+	{
+		"en"		"Gnome"
+		"pt"		"Gnomo"
+		"pt_p"		"Gnomo"
+		"es"		"Gnomo"
+		"las"		"Gnomo"
+	}
+
+	"airstrike"
+	{
+		"en"		"Airstrike"
+		"pt"		"Ataque Aéreo"
+		"pt_p"		"Ataque Aéreo"
+		"es"		"Ataque Aéreo"
+		"las"		"Ataque Aéreo"
+	}
+	
+	"airstrike_on_crosshair"
+	{
+		"en"		"Airstrike On Crosshair"
+		"pt"		"Ataque Aéreo na Mira"
+		"pt_p"		"Ataque Aéreo na Mira"
+		"es"		"Ataque Aéreo en la Mira"
+		"las"		"Ataque Aéreo en la Mira"
+	}
+
+	"airstrike_on_position"
+	{
+		"en"		"Airstrike On Myself"
+		"pt"		"Ataque Aéreo na Minha Posição"
+		"pt_p"		"Ataque Aéreo na Minha Posição"
+		"es"		"Ataque Aéreo en Mi Posición"
+		"las"		"Ataque Aéreo en Mi Posición"
+	}
+	
+	"extinguisher"
+	{
+		"en"		"Extinguisher/Flamethrower"
+		"pt"		"Extintor/Lança-Chamas"
+		"pt_p"		"Extintor/Lança-Chamas"
+		"es"		"Extintor/Lanzallamas"
+		"las"		"Extintor/Lanzallamas"
+	}
+
+	"lethal_ammo"
+	{
+		"en"		"Lethal Ammo"
+		"pt"		"Munição Letal"
+		"pt_p"		"Munição Letal"
+		"es"		"Munición Letal"
+		"las"		"Munición Letal"
+	}
+
+	"lethal_ammo_3"
+	{
+		"en"		"Lethal Ammo (3 bullets)"
+		"pt"		"Munição Letal (3 balas)"
+		"pt_p"		"Munição Letal (3 balas)"
+		"es"		"Munición Letal (3 balas)"
+		"las"		"Munición Letal (3 balas)"
+	}
+
+	"LA_CHARGING"
+	{
+		"en"		"Filling Lethal Ammo"
+		"pt"		"Carregando Munição Letal"
+		"pt_p"		"A Carregar Munição Letal"
+		"es"		"Cargando Munición Letal"
+		"las"		"Cargando Munición Letal"
+	}
+
+	"LA_CHARGED"
+	{
+		"en"		"Lethal Ammo is Filled"
+		"pt"		"Munição Letal Carregada"
+		"pt_p"		"Munição Letal Carregada"
+		"es"		"Munición Letal Cargada"
+		"las"		"Munición Letal Cargada"
+	}
+
+	"LA_REMAINING"
+	{
+		"en"		"Remaining Ammo"
+		"pt"		"Munição Restante"
+		"pt_p"		"Munição Restante"
+		"es"		"Munición Restante"
+		"las"		"Munición Restante"
+	}
+}
