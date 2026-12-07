@@ -866,7 +866,7 @@ void GiveAward(int client)
 				case 3:
 				{
 					AwardSpeed(client);
-					AnnounceReward(client, "REWARD_SPEED_PLAYER", "REWARD_SPEED", "Speed", "Rewarded Speed", sHint, sizeof(sHint));
+					AnnounceReward(client, "REWARD_SPEED_PLAYER", "REWARD_SPEED", "Speed", "Rewarded Speed", sHint, sizeof(sHint), g_fCvarSpeed);
 				}
 				case 4:
 				{
@@ -892,17 +892,17 @@ void GiveAward(int client)
 				case 7:
 				{
 					AwardInfiniteAmmo(client);
-					AnnounceReward(client, "REWARD_INFAMMO_PLAYER", "REWARD_INFAMMO", "Infinite Ammo", "Rewarded Infinite Ammo", sHint, sizeof(sHint));
+					AnnounceReward(client, "REWARD_INFAMMO_PLAYER", "REWARD_INFAMMO", "Infinite Ammo", "Rewarded Infinite Ammo", sHint, sizeof(sHint), g_fCvarInfAmmoDuration);
 				}
 				case 8:
 				{
 					AwardDamageBoost(client);
-					AnnounceReward(client, "REWARD_DAMAGE_PLAYER", "REWARD_DAMAGE", "Damage Boost", "Rewarded Damage Boost", sHint, sizeof(sHint));
+					AnnounceReward(client, "REWARD_DAMAGE_PLAYER", "REWARD_DAMAGE", "Damage Boost", "Rewarded Damage Boost", sHint, sizeof(sHint), g_fCvarDamageDuration);
 				}
 				case 9:
 				{
 					AwardShield(client);
-					AnnounceReward(client, "REWARD_SHIELD_PLAYER", "REWARD_SHIELD", "Damage Shield", "Rewarded Damage Shield", sHint, sizeof(sHint));
+					AnnounceReward(client, "REWARD_SHIELD_PLAYER", "REWARD_SHIELD", "Damage Shield", "Rewarded Damage Shield", sHint, sizeof(sHint), g_fCvarShieldDuration);
 				}
 			}
 
@@ -911,22 +911,44 @@ void GiveAward(int client)
 	}
 }
 
-void AnnounceReward(int client, const char[] chatPhrase, const char[] hintPhrase, const char[] fallbackReward, const char[] fallbackHint, char[] hintOut, int hintMaxLen)
+void AnnounceReward(int client, const char[] chatPhrase, const char[] hintPhrase, const char[] fallbackReward, const char[] fallbackHint, char[] hintOut, int hintMaxLen, float duration = -1.0)
 {
+	int iSeconds = RoundToNearest(duration);
+
 	if( g_bCvarChatAnnounce )
 	{
 		if( g_bTranslations )
-			PrintToChatAll("\x04[\x05Gift\x04] \x01%t", chatPhrase, client);
+		{
+			if( duration >= 0.0 )
+				PrintToChatAll("\x04[\x05Gift\x04] \x01%t", chatPhrase, client, iSeconds);
+			else
+				PrintToChatAll("\x04[\x05Gift\x04] \x01%t", chatPhrase, client);
+		}
 		else
-			PrintToChatAll("\x04[\x05Gift\x04] \x01Rewarded \x05%s \x01to \x04%N", fallbackReward, client);
+		{
+			if( duration >= 0.0 )
+				PrintToChatAll("\x04[\x05Gift\x04] \x01Rewarded \x05%s \x01to \x04%N \x01(\x05%ds\x01)", fallbackReward, client, iSeconds);
+			else
+				PrintToChatAll("\x04[\x05Gift\x04] \x01Rewarded \x05%s \x01to \x04%N", fallbackReward, client);
+		}
 	}
 
 	if( g_bCvarInstructorAnnounce )
 	{
 		if( g_bTranslations )
-			FormatEx(hintOut, hintMaxLen, "%T", hintPhrase, client);
+		{
+			if( duration >= 0.0 )
+				FormatEx(hintOut, hintMaxLen, "%T", hintPhrase, client, iSeconds);
+			else
+				FormatEx(hintOut, hintMaxLen, "%T", hintPhrase, client);
+		}
 		else
-			strcopy(hintOut, hintMaxLen, fallbackHint);
+		{
+			if( duration >= 0.0 )
+				FormatEx(hintOut, hintMaxLen, "%s (%ds)", fallbackHint, iSeconds);
+			else
+				strcopy(hintOut, hintMaxLen, fallbackHint);
+		}
 	}
 }
 
