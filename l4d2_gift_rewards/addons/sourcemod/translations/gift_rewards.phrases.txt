@@ -1,0 +1,122 @@
+"Phrases"
+{
+	"REWARD_AMMO"
+	{
+		"en"			"Rewarded Ammo"
+		"es"			"Obtuviste Munición"
+		"las"			"Obtuviste Munición"
+		"pt"			"Recompensa: Munição"
+		"pt_p"			"Recompensa: Munição"
+	}
+	"REWARD_AMMO_PLAYER"
+	{
+		"#format"		"{1:N}"
+		"en"			"Rewarded Ammo to {1}"
+		"es"			"{1} obtuvo Munición"
+		"las"			"{1} obtuvo Munición"
+		"pt"			"{1} recebeu Munição"
+		"pt_p"			"{1} recebeu Munição"
+	}
+	"REWARD_AMMO_FAILURE_PLAYER"
+	{
+		"#format"		"{1:N}"
+		"en"			"Rewarded Ammo to {1}... But their weapon can't be refilled."
+		"es"			"{1} obtuvo Munición... Pero su arma actual no se puede recargar."
+		"las"			"{1} obtuvo Munición... Pero su arma actual no puede recargarse."
+		"pt"			"{1} recebeu Munição... Mas a arma atual não pode ser recarregada."
+		"pt_p"			"{1} recebeu Munição... Mas a arma atual não pode ser recarregada."
+	}
+	"REWARD_AMMO_FAILURE"
+	{
+		"en"			"Rewarded Ammo... But your weapon can't be refilled."
+		"es"			"Obtuviste Munición... Pero tu arma actual no se puede recargar."
+		"las"			"Obtuviste Munición... Pero tu arma actual no puede recargarse."
+		"pt"			"Recompensa: Munição... Mas sua arma atual não pode ser recarregada."
+		"pt_p"			"Recompensa: Munição... Mas a tua arma atual não pode ser recarregada."
+	}
+	"REWARD_HEALTH"
+	{
+		"en"			"Rewarded Health"
+		"es"			"Obtuviste Vida"
+		"las"			"Obtuviste Vida"
+		"pt"			"Recompensa: Vida"
+		"pt_p"			"Recompensa: Vida"
+	}
+	"REWARD_HEALTH_PLAYER"
+	{
+		"#format"		"{1:N}"
+		"en"			"Rewarded Health to {1}"
+		"es"			"{1} obtuvo Vida"
+		"las"			"{1} obtuvo Vida"
+		"pt"			"{1} recebeu Vida"
+		"pt_p"			"{1} recebeu Vida"
+	}
+	"REWARD_SPEED"
+	{
+		"en"			"Rewarded Speed"
+		"es"			"Obtuviste Velocidad"
+		"las"			"Obtuviste Velocidad"
+		"pt"			"Recompensa: Velocidade"
+		"pt_p"			"Recompensa: Velocidade"
+	}
+	"REWARD_SPEED_PLAYER"
+	{
+		"#format"		"{1:N}"
+		"en"			"Rewarded Speed to {1}"
+		"es"			"{1} obtuvo Velocidad"
+		"las"			"{1} obtuvo Velocidad"
+		"pt"			"{1} recebeu Velocidade"
+		"pt_p"			"{1} recebeu Velocidade"
+	}
+	"REWARD_INCENDIARY"
+	{
+		"en"			"Rewarded Incendiary Ammo"
+		"es"			"Obtuviste Munición Incendiaria"
+		"las"			"Obtuviste Munición Incendiaria"
+		"pt"			"Recompensa: Munição Incendiária"
+		"pt_p"			"Recompensa: Munição Incendiária"
+	}
+	"REWARD_INCENDIARY_PLAYER"
+	{
+		"#format"		"{1:N}"
+		"en"			"Rewarded Incendiary Ammo to {1}"
+		"es"			"{1} obtuvo Munición Incendiaria"
+		"las"			"{1} obtuvo Munición Incendiaria"
+		"pt"			"{1} recebeu Munição Incendiária"
+		"pt_p"			"{1} recebeu Munição Incendiária"
+	}
+	"REWARD_EXPLOSIVE"
+	{
+		"en"			"Rewarded Explosive Ammo"
+		"es"			"Obtuviste Munición Explosiva"
+		"las"			"Obtuviste Munición Explosiva"
+		"pt"			"Recompensa: Munição Explosiva"
+		"pt_p"			"Recompensa: Munição Explosiva"
+	}
+	"REWARD_EXPLOSIVE_PLAYER"
+	{
+		"#format"		"{1:N}"
+		"en"			"Rewarded Explosive Ammo to {1}"
+		"es"			"{1} obtuvo Munición Explosiva"
+		"las"			"{1} obtuvo Munición Explosiva"
+		"pt"			"{1} recebeu Munição Explosiva"
+		"pt_p"			"{1} recebeu Munição Explosiva"
+	}
+	"REWARD_UPGRADE_AMMO_FAILURE"
+	{
+		"en"			"Rewarded Special Ammo... But your weapon can't receive it."
+		"es"			"Obtuviste Munición Especial... Pero tu arma actual no es compatible."
+		"las"			"Obtuviste Munición Especial... Pero tu arma actual no es compatible."
+		"pt"			"Recompensa: Munição Especial... Mas sua arma atual não é compatível."
+		"pt_p"			"Recompensa: Munição Especial... Mas a tua arma atual não é compatível."
+	}
+	"REWARD_UPGRADE_AMMO_FAILURE_PLAYER"
+	{
+		"#format"		"{1:N}"
+		"en"			"Rewarded Special Ammo to {1}... But their weapon can't receive it."
+		"es"			"{1} obtuvo Munición Especial... Pero su arma actual no es compatible."
+		"las"			"{1} obtuvo Munición Especial... Pero su arma actual no es compatible."
+		"pt"			"{1} recebeu Munição Especial... Mas a arma atual não é compatível."
+		"pt_p"			"{1} recebeu Munição Especial... Mas a arma atual não é compatível."
+	}
+}
