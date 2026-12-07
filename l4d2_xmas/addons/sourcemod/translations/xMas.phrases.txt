@@ -1,0 +1,150 @@
+"Phrases"
+{
+	"xMas1"
+	{
+		"#format"	"{1:d}"
+		"en"		"Happy {1} to you!"
+		"es"		"¡Feliz {1} para ti!"
+		"las"		"¡Feliz {1} para ti!"
+		"pt"		"Feliz {1} para você!"
+		"pt_p"		"Feliz {1} para ti!"
+	}
+	"xMas2"
+	{
+		"#format"	"{1:d}"
+		"en"		"Wishing everyone a Happy New Year {1}!"
+		"es"		"¡Les deseo a todos un Feliz Año Nuevo {1}!"
+		"las"		"¡Les deseo a todos un Feliz Año Nuevo {1}!"
+		"pt"		"Desejo a todos um Feliz Ano Novo {1}!"
+		"pt_p"		"Desejo a todos um Feliz Ano Novo {1}!"
+	}
+	"xMas3"
+	{
+		"en"		"Happy New Year to you!"
+		"es"		"¡Feliz Año Nuevo para ti!"
+		"las"		"¡Feliz Año Nuevo para ti!"
+		"pt"		"Feliz Ano Novo para você!"
+		"pt_p"		"Feliz Ano Novo para ti!"
+	}
+	"xMas4"
+	{
+		"en"		"Merry Christmas & Happy New Year!"
+		"es"		"¡Feliz Navidad y Próspero Año Nuevo!"
+		"las"		"¡Feliz Navidad y Próspero Año Nuevo!"
+		"pt"		"Feliz Natal e Próspero Ano Novo!"
+		"pt_p"		"Feliz Natal e Próspero Ano Novo!"
+	}
+	"xMas5"
+	{
+		"en"		"Merry Christmas to you!"
+		"es"		"¡Feliz Navidad para ti!"
+		"las"		"¡Feliz Navidad para ti!"
+		"pt"		"Feliz Natal para você!"
+		"pt_p"		"Feliz Natal para ti!"
+	}
+	"xMas6"
+	{
+		"en"		"Bright & Joyful Christmas!"
+		"es"		"¡Que tengas una Navidad brillante y llena de alegría!"
+		"las"		"¡Que tengas una Navidad brillante y llena de alegría!"
+		"pt"		"Um Natal brilhante e cheio de alegria!"
+		"pt_p"		"Um Natal brilhante e cheio de alegria!"
+	}
+	"xMas7"
+	{
+		"en"		"A Merry Christmas and a Prosperous New Year!"
+		"es"		"¡Una Feliz Navidad y un Próspero Año Nuevo!"
+		"las"		"¡Una Feliz Navidad y un Próspero Año Nuevo!"
+		"pt"		"Um Feliz Natal e um Próspero Ano Novo!"
+		"pt_p"		"Um Feliz Natal e um Próspero Ano Novo!"
+	}
+	"xMas8"
+	{
+		"en"		"Wishing all my dear friends and their dear friends a year of peace, happiness and joy..."
+		"es"		"Deseando a todos mis queridos amigos y sus seres queridos un año de paz, felicidad y alegría..."
+		"las"		"Deseando a todos mis queridos amigos y sus seres queridos un año de paz, felicidad y alegría..."
+		"pt"		"Desejando a todos os meus queridos amigos e seus entes queridos um ano de paz, felicidade e alegria..."
+		"pt_p"		"Desejando a todos os meus queridos amigos e aos seus entes queridos um ano de paz, felicidade e alegria..."
+	}
+	"xMas9"
+	{
+		"en"		"Ho! Ho! Ho! :)"
+		"es"		"¡Jo! ¡Jo! ¡Jo! :)"
+		"las"		"¡Jo! ¡Jo! ¡Jo! :)"
+		"pt"		"Ho! Ho! Ho! :)"
+		"pt_p"		"Ho! Ho! Ho! :)"
+	}
+	"xMas10"
+	{
+		"en"		"HAPPY NEW YEAR L4D GAMERS! - by raziEiL"
+		"es"		"¡FELIZ AÑO NUEVO JUGADORES DE L4D! - por raziEiL"
+		"las"		"¡FELIZ AÑO NUEVO JUGADORES DE L4D! - por raziEiL"
+		"pt"		"FELIZ ANO NOVO JOGADORES DE L4D! - por raziEiL"
+		"pt_p"		"FELIZ ANO NOVO JOGADORES DE L4D! - por raziEiL"
+	}
+	"xMas11"
+	{
+		"en"		"Here's wishing you all the joys of the season. Wish you and your family a Merry Christmas!"
+		"es"		"Te deseamos todas las alegrías de esta época. ¡Feliz Navidad para ti y tu familia!"
+		"las"		"Te deseamos todas las alegrías de esta época. ¡Feliz Navidad para ti y tu familia!"
+		"pt"		"Desejamos a você todas as alegrias desta época. Feliz Natal para você e sua família!"
+		"pt_p"		"Desejamos-te todas as alegrias desta época. Feliz Natal para ti e para a tua família!"
+	}
+	"xMas12"
+	{
+		"en"		"be happy!"
+		"es"		"¡sean felices!"
+		"las"		"¡sean felices!"
+		"pt"		"sejam felizes!"
+		"pt_p"		"sejam felizes!"
+	}
+	"xMas Enable"
+	{
+		"en"		"Christmas music enabled."
+		"es"		"Música navideña activada."
+		"las"		"Música navideña activada."
+		"pt"		"Música de Natal ativada."
+		"pt_p"		"Música de Natal ativada."
+	}
+	"xMas Disable"
+	{
+		"en"		"Christmas music disabled."
+		"es"		"Música navideña desactivada."
+		"las"		"Música navideña desactivada."
+		"pt"		"Música de Natal desativada."
+		"pt_p"		"Música de Natal desativada."
+	}
+	"xMas Msg"
+	{
+		"en"		"Merry Christmas and a Happy New Year to you!"
+		"es"		"¡Feliz Navidad y Próspero Año Nuevo para ti!"
+		"las"		"¡Feliz Navidad y Próspero Año Nuevo para ti!"
+		"pt"		"Feliz Natal e um Próspero Ano Novo para você!"
+		"pt_p"		"Feliz Natal e um Próspero Ano Novo para ti!"
+	}
+	"xMas Limit"
+	{
+		"en"		"You have already reached the limit of greeting messages on this map."
+		"es"		"Ya alcanzaste el límite de mensajes de felicitación en este mapa."
+		"las"		"Ya alcanzaste el límite de mensajes de felicitación en este mapa."
+		"pt"		"Você já atingiu o limite de mensagens de felicitação neste mapa."
+		"pt_p"		"Já atingiste o limite de mensagens de felicitação neste mapa."
+	}
+	"zMas Help"
+	{
+		"en"		"Usage: /xmas <Name> \"Your Message\". Example: /xmas Nick \"Merry Christmas!\""
+		"es"		"Uso: /xmas <Nombre> \"Tu Mensaje\". Ejemplo: /xmas Nick \"¡Feliz Navidad!\""
+		"las"		"Uso: /xmas <Nombre> \"Tu Mensaje\". Ejemplo: /xmas Nick \"¡Feliz Navidad!\""
+		"pt"		"Uso: /xmas <Nome> \"Sua Mensagem\". Exemplo: /xmas Nick \"Feliz Natal!\""
+		"pt_p"		"Uso: /xmas <Nome> \"A Tua Mensagem\". Exemplo: /xmas Nick \"Feliz Natal!\""
+	}
+	"zMas Msg"
+	{
+		"#format"	"{1:N}"
+		"en"		"Oh! You were greeted by {1}, type /xmas to reply."
+		"es"		"¡Oh! Recibiste una felicitación de {1}, escribe /xmas para responder."
+		"las"		"¡Oh! Recibiste una felicitación de {1}, escribe /xmas para responder."
+		"pt"		"Opa! Você recebeu felicitações de {1}, digite /xmas para responder."
+		"pt_p"		"Opa! Recebeste felicitações de {1}, escreve /xmas para responder."
+	}
+}
