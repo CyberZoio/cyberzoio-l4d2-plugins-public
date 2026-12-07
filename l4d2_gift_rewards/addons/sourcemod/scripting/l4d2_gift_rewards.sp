@@ -96,12 +96,13 @@
 // #define SOUND_DROP			"ui/gift_drop.wav" // Not required, here for reference.
 
 
-ConVar g_hCvarAllow, g_hCvarMPGameMode, g_hCvarModes, g_hCvarModesOff, g_hCvarModesTog, g_hCvarChance1, g_hCvarChance2, g_hCvarChance3, g_hCvarChance4, g_hCvarChance5, g_hCvarCount, g_hGameDrop, g_hCvarDrop, g_hCvarSize, g_hCvarSpeed, g_hCvarHeal, g_hCvarRefillTier3, g_hCvarChatAnnounce, g_hCvarInstructorAnnounce;// g_hCvarSizeStart
-int g_iCvarChance1, g_iCvarChance2, g_iCvarChance3, g_iCvarChance4, g_iCvarChance5, g_iTotalChance, g_iCvarCount, g_iDeathCount, g_iCvarHeal;
+ConVar g_hCvarAllow, g_hCvarMPGameMode, g_hCvarModes, g_hCvarModesOff, g_hCvarModesTog, g_hCvarChance1, g_hCvarChance2, g_hCvarChance3, g_hCvarChance4, g_hCvarChance5, g_hCvarChance6, g_hCvarChance7, g_hCvarChance8, g_hCvarChance9, g_hCvarCount, g_hGameDrop, g_hCvarDrop, g_hCvarSize, g_hCvarSpeed, g_hCvarHeal, g_hCvarRefillTier3, g_hCvarInfAmmoDuration, g_hCvarDamageDuration, g_hCvarDamageMult, g_hCvarShieldDuration, g_hCvarShieldMult, g_hCvarChatAnnounce, g_hCvarInstructorAnnounce;// g_hCvarSizeStart
+int g_iCvarChance1, g_iCvarChance2, g_iCvarChance3, g_iCvarChance4, g_iCvarChance5, g_iCvarChance6, g_iCvarChance7, g_iCvarChance8, g_iCvarChance9, g_iTotalChance, g_iCvarCount, g_iDeathCount, g_iCvarHeal;
 bool g_bCvarAllow, g_bMapStarted, g_bLateLoad, g_bTranslations;
 bool g_bCvarRefillTier3, g_bCvarChatAnnounce, g_bCvarInstructorAnnounce;
 bool g_bLeft4DHooks, g_bWeaponHandling;
-float g_fGameDrop, g_fCvarDrop, g_fCvarSize, g_fCvarSpeed, g_fRewarded[MAXPLAYERS + 1];// g_fCvarSizeStart
+float g_fGameDrop, g_fCvarDrop, g_fCvarSize, g_fCvarSpeed, g_fCvarInfAmmoDuration, g_fCvarDamageDuration, g_fCvarDamageMult, g_fCvarShieldDuration, g_fCvarShieldMult;
+float g_fRewarded[MAXPLAYERS + 1], g_fInfAmmoEnd[MAXPLAYERS + 1], g_fDamageEnd[MAXPLAYERS + 1], g_fShieldEnd[MAXPLAYERS + 1];// g_fCvarSizeStart
 Handle g_hSDK_CreateGift;
 
 /* Patch Method - replaced with manually spawning
@@ -125,7 +126,6 @@ enum L4D2IntWeaponAttributes
 forward void L4D_OnGameModeChange(int gamemode);
 native int L4D_GetGameModeType();
 native int L4D2_GetIntWeaponAttribute(const char[] weaponName, L4D2IntWeaponAttributes attr);
-native bool L4D_IsPlayerIncapacitated(int client);
 native void L4D_ReviveSurvivor(int client);
 
 
@@ -203,7 +203,6 @@ public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int err_max
 
 	MarkNativeAsOptional("L4D_GetGameModeType");
 	MarkNativeAsOptional("L4D2_GetIntWeaponAttribute");
-	MarkNativeAsOptional("L4D_IsPlayerIncapacitated");
 	MarkNativeAsOptional("L4D_ReviveSurvivor");
 
 	return APLRes_Success;
@@ -300,6 +299,10 @@ public void OnPluginStart()
 	g_hCvarChance3 = CreateConVar(		"l4d2_gift_rewards_chance_speed",		"100",			"Chance to reward increased speed and adrenaline effect.", CVAR_FLAGS );
 	g_hCvarChance4 = CreateConVar(		"l4d2_gift_rewards_chance_incendiary",	"100",			"Chance to reward Incendiary Ammo for the players primary weapon.", CVAR_FLAGS );
 	g_hCvarChance5 = CreateConVar(		"l4d2_gift_rewards_chance_explosive",	"100",			"Chance to reward Explosive Ammo for the players primary weapon.", CVAR_FLAGS );
+	g_hCvarChance6 = CreateConVar(		"l4d2_gift_rewards_chance_laser",		"100",			"Chance to reward Laser Sight for the players primary weapon.", CVAR_FLAGS );
+	g_hCvarChance7 = CreateConVar(		"l4d2_gift_rewards_chance_infammo",		"100",			"Chance to reward temporary Infinite Ammo.", CVAR_FLAGS );
+	g_hCvarChance8 = CreateConVar(		"l4d2_gift_rewards_chance_damage",		"100",			"Chance to reward temporary Increased Damage.", CVAR_FLAGS );
+	g_hCvarChance9 = CreateConVar(		"l4d2_gift_rewards_chance_shield",		"100",			"Chance to reward temporary Damage Reduction / Shield.", CVAR_FLAGS );
 	g_hCvarCount = CreateConVar(		"l4d2_gift_rewards_count",			"5",			"0=No restriction. This number of Special Infected must die before allowing the drop chance of spawning a Gift.", CVAR_FLAGS );
 	g_hCvarDrop = CreateConVar(			"l4d2_gift_rewards_drop",			"-1.0",			"-1.0=Use games z_holiday_gift_drop_chance cvar value. 0.0=Off. 1.0=Maximum chance. The chance to randomly drop gifts on Special Infected death.", CVAR_FLAGS, true, -1.0, true, 1.0 );
 	g_hCvarSize = CreateConVar(			"l4d2_gift_rewards_size",			"0.0",			"0.0=Off. Reduces the size of gifts over this many seconds.", CVAR_FLAGS );
@@ -307,6 +310,11 @@ public void OnPluginStart()
 	g_hCvarSpeed = CreateConVar(				"l4d2_gift_rewards_speed",					"20.0",			"Duration the increased speed and adrenaline effect affects a player.", CVAR_FLAGS );
 	g_hCvarHeal = CreateConVar(					"l4d2_gift_rewards_heal",					"0",			"0=Restore full permanent health. >0=Amount of temporary health to give instead.", CVAR_FLAGS, true, 0.0, true, 100.0 );
 	g_hCvarRefillTier3 = CreateConVar(			"l4d2_gift_rewards_ammo_refill_tier_3",		"0",			"0=Do not refill tier 3 weapons (M60 and Grenade Launcher), 1=Refill tier 3 weapons. Requires Left4DHooks.", CVAR_FLAGS );
+	g_hCvarInfAmmoDuration = CreateConVar(		"l4d2_gift_rewards_infammo_duration",		"15.0",			"Duration in seconds of the temporary Infinite Ammo buff.", CVAR_FLAGS, true, 1.0 );
+	g_hCvarDamageDuration = CreateConVar(		"l4d2_gift_rewards_damage_duration",		"15.0",			"Duration in seconds of the temporary Increased Damage buff.", CVAR_FLAGS, true, 1.0 );
+	g_hCvarDamageMult = CreateConVar(			"l4d2_gift_rewards_damage_mult",			"1.5",			"Damage multiplier for the Increased Damage buff (e.g., 1.5 = +50% damage).", CVAR_FLAGS, true, 1.0, true, 10.0 );
+	g_hCvarShieldDuration = CreateConVar(		"l4d2_gift_rewards_shield_duration",		"15.0",			"Duration in seconds of the temporary Damage Reduction / Shield buff.", CVAR_FLAGS, true, 1.0 );
+	g_hCvarShieldMult = CreateConVar(			"l4d2_gift_rewards_shield_mult",			"0.5",			"Incoming damage multiplier while shielded (0.0=Invulnerable, 0.5=50% damage reduction).", CVAR_FLAGS, true, 0.0, true, 1.0 );
 	g_hCvarChatAnnounce = CreateConVar(			"l4d2_gift_rewards_chat_announce",			"1",			"0=Off, 1=Print a chat message whenever someone gets a gift reward.", CVAR_FLAGS );
 	g_hCvarInstructorAnnounce = CreateConVar(	"l4d2_gift_rewards_instructor_announce",	"1",			"0=Off, 1=Show an instructor hint to the player who picked up a gift reward.", CVAR_FLAGS );
 	g_hCvarModes = CreateConVar(				"l4d2_gift_rewards_modes",					"",				"Turn on the plugin in these game modes, separate by commas (no spaces). (Empty = all).", CVAR_FLAGS );
@@ -329,6 +337,10 @@ public void OnPluginStart()
 	g_hCvarChance3.AddChangeHook(ConVarChanged_Cvars);
 	g_hCvarChance4.AddChangeHook(ConVarChanged_Cvars);
 	g_hCvarChance5.AddChangeHook(ConVarChanged_Cvars);
+	g_hCvarChance6.AddChangeHook(ConVarChanged_Cvars);
+	g_hCvarChance7.AddChangeHook(ConVarChanged_Cvars);
+	g_hCvarChance8.AddChangeHook(ConVarChanged_Cvars);
+	g_hCvarChance9.AddChangeHook(ConVarChanged_Cvars);
 	g_hCvarCount.AddChangeHook(ConVarChanged_Cvars);
 	g_hCvarDrop.AddChangeHook(ConVarChanged_Cvars);
 	g_hCvarSize.AddChangeHook(ConVarChanged_Cvars);
@@ -336,6 +348,11 @@ public void OnPluginStart()
 	g_hCvarSpeed.AddChangeHook(ConVarChanged_Cvars);
 	g_hCvarHeal.AddChangeHook(ConVarChanged_Cvars);
 	g_hCvarRefillTier3.AddChangeHook(ConVarChanged_Cvars);
+	g_hCvarInfAmmoDuration.AddChangeHook(ConVarChanged_Cvars);
+	g_hCvarDamageDuration.AddChangeHook(ConVarChanged_Cvars);
+	g_hCvarDamageMult.AddChangeHook(ConVarChanged_Cvars);
+	g_hCvarShieldDuration.AddChangeHook(ConVarChanged_Cvars);
+	g_hCvarShieldMult.AddChangeHook(ConVarChanged_Cvars);
 	g_hCvarChatAnnounce.AddChangeHook(ConVarChanged_Cvars);
 	g_hCvarInstructorAnnounce.AddChangeHook(ConVarChanged_Cvars);
 
@@ -359,7 +376,23 @@ public void OnPluginStart()
 	RegAdminCmd("sm_gifter",	CmdReward,		ADMFLAG_ROOT);
 
 	if( g_bLateLoad )
+	{
 		g_bMapStarted = true;
+
+		for( int i = 1; i <= MaxClients; i++ )
+		{
+			if( IsClientInGame(i) )
+				SDKHook(i, SDKHook_OnTakeDamage, OnTakeDamage_Player);
+		}
+
+		int ent = -1;
+		while( (ent = FindEntityByClassname(ent, "infected")) != -1 )
+			SDKHook(ent, SDKHook_OnTakeDamage, OnTakeDamage_Infected);
+
+		ent = -1;
+		while( (ent = FindEntityByClassname(ent, "witch")) != -1 )
+			SDKHook(ent, SDKHook_OnTakeDamage, OnTakeDamage_Infected);
+	}
 }
 
 /* Patch Method - replaced with manually spawning
@@ -375,11 +408,27 @@ public void OnMapEnd()
 	ResetPlugin();
 }
 
+public void OnClientPutInServer(int client)
+{
+	SDKHook(client, SDKHook_OnTakeDamage, OnTakeDamage_Player);
+}
+
+public void OnClientDisconnect(int client)
+{
+	g_fRewarded[client] = 0.0;
+	g_fInfAmmoEnd[client] = 0.0;
+	g_fDamageEnd[client] = 0.0;
+	g_fShieldEnd[client] = 0.0;
+}
+
 void ResetPlugin()
 {
 	for( int i = 1; i <= MaxClients; i++ )
 	{
 		g_fRewarded[i] = 0.0;
+		g_fInfAmmoEnd[i] = 0.0;
+		g_fDamageEnd[i] = 0.0;
+		g_fShieldEnd[i] = 0.0;
 	}
 
 	g_iDeathCount = 0;
@@ -514,6 +563,11 @@ void GetCvars()
 	g_fCvarSpeed = g_hCvarSpeed.FloatValue;
 	g_iCvarHeal = g_hCvarHeal.IntValue;
 	g_bCvarRefillTier3 = g_hCvarRefillTier3.BoolValue;
+	g_fCvarInfAmmoDuration = g_hCvarInfAmmoDuration.FloatValue;
+	g_fCvarDamageDuration = g_hCvarDamageDuration.FloatValue;
+	g_fCvarDamageMult = g_hCvarDamageMult.FloatValue;
+	g_fCvarShieldDuration = g_hCvarShieldDuration.FloatValue;
+	g_fCvarShieldMult = g_hCvarShieldMult.FloatValue;
 	g_bCvarChatAnnounce = g_hCvarChatAnnounce.BoolValue;
 	g_bCvarInstructorAnnounce = g_hCvarInstructorAnnounce.BoolValue;
 
@@ -523,6 +577,10 @@ void GetCvars()
 	g_iCvarChance3 = GetChance(g_hCvarChance3);
 	g_iCvarChance4 = GetChance(g_hCvarChance4);
 	g_iCvarChance5 = GetChance(g_hCvarChance5);
+	g_iCvarChance6 = GetChance(g_hCvarChance6);
+	g_iCvarChance7 = GetChance(g_hCvarChance7);
+	g_iCvarChance8 = GetChance(g_hCvarChance8);
+	g_iCvarChance9 = GetChance(g_hCvarChance9);
 
 	if( g_fCvarDrop < 0.0 ) g_fCvarDrop = g_fGameDrop;
 }
@@ -552,6 +610,7 @@ void IsAllowed()
 		HookEvent("christmas_gift_grab",	Event_Gift);
 		HookEvent("player_death",			Event_Death);
 		HookEvent("round_end",				Event_Round, EventHookMode_PostNoCopy);
+		HookEvent("weapon_fire",			Event_WeaponFire);
 	}
 
 	else if( g_bCvarAllow == true && (bCvarAllow == false || bAllowMode == false) )
@@ -562,6 +621,7 @@ void IsAllowed()
 		UnhookEvent("christmas_gift_grab",	Event_Gift);
 		UnhookEvent("player_death",			Event_Death);
 		UnhookEvent("round_end",			Event_Round, EventHookMode_PostNoCopy);
+		UnhookEvent("weapon_fire",			Event_WeaponFire);
 	}
 }
 
@@ -681,6 +741,10 @@ public void OnEntityCreated(int entity, const char[] classname)
 		// if( g_fCvarSize )
 		CreateTimer(0.1, TimerSize, EntIndexToEntRef(entity), TIMER_REPEAT|TIMER_FLAG_NO_MAPCHANGE);
 	}
+	else if( strcmp(classname, "infected") == 0 || strcmp(classname, "witch") == 0 )
+	{
+		SDKHook(entity, SDKHook_OnTakeDamage, OnTakeDamage_Infected);
+	}
 }
 
 Action TimerSize(Handle timer, int entity)
@@ -754,6 +818,10 @@ void GiveAward(int client)
 		else if(	g_iCvarChance3 && random <= g_iCvarChance3 )		random = 3;
 		else if(	g_iCvarChance4 && random <= g_iCvarChance4 )		random = 4;
 		else if(	g_iCvarChance5 && random <= g_iCvarChance5 )		random = 5;
+		else if(	g_iCvarChance6 && random <= g_iCvarChance6 )		random = 6;
+		else if(	g_iCvarChance7 && random <= g_iCvarChance7 )		random = 7;
+		else if(	g_iCvarChance8 && random <= g_iCvarChance8 )		random = 8;
+		else if(	g_iCvarChance9 && random <= g_iCvarChance9 )		random = 9;
 		else random = 0;
 		// PrintToServer("Reward chosen %d", random);
 
@@ -813,6 +881,28 @@ void GiveAward(int client)
 						AnnounceReward(client, "REWARD_EXPLOSIVE_PLAYER", "REWARD_EXPLOSIVE", "Explosive Ammo", "Rewarded Explosive Ammo", sHint, sizeof(sHint));
 					else
 						AnnounceReward(client, "REWARD_UPGRADE_AMMO_FAILURE_PLAYER", "REWARD_UPGRADE_AMMO_FAILURE", "Explosive Ammo (weapon incompatible)", "Rewarded Special Ammo... But your weapon can't receive it.", sHint, sizeof(sHint));
+				}
+				case 6:
+				{
+					if( GiveLaserSight(client) )
+						AnnounceReward(client, "REWARD_LASER_PLAYER", "REWARD_LASER", "Laser Sight", "Rewarded Laser Sight", sHint, sizeof(sHint));
+					else
+						AnnounceReward(client, "REWARD_LASER_FAILURE_PLAYER", "REWARD_LASER_FAILURE", "Laser Sight (weapon incompatible)", "Rewarded Laser Sight... But your weapon can't receive it.", sHint, sizeof(sHint));
+				}
+				case 7:
+				{
+					AwardInfiniteAmmo(client);
+					AnnounceReward(client, "REWARD_INFAMMO_PLAYER", "REWARD_INFAMMO", "Infinite Ammo", "Rewarded Infinite Ammo", sHint, sizeof(sHint));
+				}
+				case 8:
+				{
+					AwardDamageBoost(client);
+					AnnounceReward(client, "REWARD_DAMAGE_PLAYER", "REWARD_DAMAGE", "Damage Boost", "Rewarded Damage Boost", sHint, sizeof(sHint));
+				}
+				case 9:
+				{
+					AwardShield(client);
+					AnnounceReward(client, "REWARD_SHIELD_PLAYER", "REWARD_SHIELD", "Damage Shield", "Rewarded Damage Shield", sHint, sizeof(sHint));
 				}
 			}
 
@@ -943,6 +1033,139 @@ bool GiveUpgradeAmmo(int client, bool explosive)
 	return true;
 }
 
+bool GiveLaserSight(int client)
+{
+	int weapon = GetPlayerWeaponSlot(client, 0);
+	if( weapon == -1 || !HasEntProp(weapon, Prop_Send, "m_upgradeBitVec") )
+		return false;
+
+	int upgradeBits = GetEntProp(weapon, Prop_Send, "m_upgradeBitVec");
+	if( upgradeBits & 4 )
+		return false;
+
+	int bits = GetUserFlagBits(client);
+	int flags = GetCommandFlags("upgrade_add");
+	SetUserFlagBits(client, ADMFLAG_ROOT);
+	SetCommandFlags("upgrade_add", flags & ~FCVAR_CHEAT);
+	FakeClientCommand(client, "upgrade_add LASER_SIGHT");
+	SetUserFlagBits(client, bits);
+	SetCommandFlags("upgrade_add", flags);
+
+	return true;
+}
+
+void AwardInfiniteAmmo(int client)
+{
+	g_fInfAmmoEnd[client] = GetGameTime() + g_fCvarInfAmmoDuration;
+
+	int weapon = GetPlayerWeaponSlot(client, 0);
+	if( weapon != -1 && HasEntProp(weapon, Prop_Send, "m_iClip1") && GetEntProp(weapon, Prop_Send, "m_iClip1") <= 0 )
+	{
+		if( g_bLeft4DHooks )
+		{
+			char sTemp[32];
+			GetEdictClassname(weapon, sTemp, sizeof(sTemp));
+			int clip = L4D2_GetIntWeaponAttribute(sTemp, L4D2IWA_ClipSize);
+			if( clip > 0 )
+				SetEntProp(weapon, Prop_Send, "m_iClip1", clip);
+		}
+		else
+		{
+			SetEntProp(weapon, Prop_Send, "m_iClip1", 1);
+		}
+	}
+
+	Event event = CreateEvent("ammo_pickup");
+	if( event != null )
+	{
+		event.SetInt("userid", GetClientUserId(client));
+		event.FireToClient(client);
+		event.Cancel();
+	}
+}
+
+void AwardDamageBoost(int client)
+{
+	g_fDamageEnd[client] = GetGameTime() + g_fCvarDamageDuration;
+}
+
+void AwardShield(int client)
+{
+	g_fShieldEnd[client] = GetGameTime() + g_fCvarShieldDuration;
+}
+
+void Event_WeaponFire(Event event, const char[] name, bool dontBroadcast)
+{
+	int client = GetClientOfUserId(event.GetInt("userid"));
+	if( client <= 0 || client > MaxClients || g_fInfAmmoEnd[client] <= GetGameTime() )
+		return;
+
+	if( !IsClientInGame(client) || !IsPlayerAlive(client) || GetClientTeam(client) != 2 )
+		return;
+
+	int weapon = GetEntPropEnt(client, Prop_Send, "m_hActiveWeapon");
+	if( weapon <= MaxClients || !IsValidEntity(weapon) )
+		return;
+
+	if( weapon != GetPlayerWeaponSlot(client, 0) && weapon != GetPlayerWeaponSlot(client, 1) )
+		return;
+
+	if( !HasEntProp(weapon, Prop_Send, "m_iClip1") )
+		return;
+
+	int clip = GetEntProp(weapon, Prop_Send, "m_iClip1");
+	if( clip > 0 )
+	{
+		SetEntProp(weapon, Prop_Send, "m_iClip1", clip + 1);
+
+		if( HasEntProp(weapon, Prop_Send, "m_nUpgradedPrimaryAmmoLoaded") )
+		{
+			int upgraded = GetEntProp(weapon, Prop_Send, "m_nUpgradedPrimaryAmmoLoaded");
+			if( upgraded > 0 )
+				SetEntProp(weapon, Prop_Send, "m_nUpgradedPrimaryAmmoLoaded", upgraded + 1);
+		}
+	}
+}
+
+Action OnTakeDamage_Player(int victim, int &attacker, int &inflictor, float &damage, int &damagetype)
+{
+	if( !g_bCvarAllow || damage <= 0.0 )
+		return Plugin_Continue;
+
+	int victimTeam = GetClientTeam(victim);
+
+	if( victimTeam == 2 && g_fShieldEnd[victim] > GetGameTime() )
+	{
+		if( g_fCvarShieldMult <= 0.0 )
+			return Plugin_Handled;
+
+		damage *= g_fCvarShieldMult;
+		return Plugin_Changed;
+	}
+
+	if( victimTeam == 3 && attacker > 0 && attacker <= MaxClients && g_fDamageEnd[attacker] > GetGameTime() && IsClientInGame(attacker) && GetClientTeam(attacker) == 2 )
+	{
+		damage *= g_fCvarDamageMult;
+		return Plugin_Changed;
+	}
+
+	return Plugin_Continue;
+}
+
+Action OnTakeDamage_Infected(int victim, int &attacker, int &inflictor, float &damage, int &damagetype)
+{
+	if( !g_bCvarAllow || damage <= 0.0 )
+		return Plugin_Continue;
+
+	if( attacker > 0 && attacker <= MaxClients && g_fDamageEnd[attacker] > GetGameTime() && IsClientInGame(attacker) && GetClientTeam(attacker) == 2 )
+	{
+		damage *= g_fCvarDamageMult;
+		return Plugin_Changed;
+	}
+
+	return Plugin_Continue;
+}
+
 void RefillAmmo(int client)
 {
 	Event event = CreateEvent("ammo_pickup");
@@ -984,7 +1207,7 @@ void RefillAmmo(int client)
 
 void HealPlayer(int client)
 {
-	if( g_bLeft4DHooks && L4D_IsPlayerIncapacitated(client) )
+	if( g_bLeft4DHooks && IsPlayerIncapacitated(client) )
 	{
 		L4D_ReviveSurvivor(client);
 		return;
@@ -1019,6 +1242,11 @@ void HealPlayer(int client)
 		SetUserFlagBits(client, bits);
 		SetCommandFlags("give", flags);
 	}
+}
+
+stock bool IsPlayerIncapacitated(int client)
+{
+	return GetEntProp(client, Prop_Send, "m_isIncapacitated", 1) != 0;
 }
 
 stock int GetPlayerTempHealth(int client)

@@ -119,4 +119,89 @@
 		"pt"			"{1} recebeu Munição Especial... Mas a arma atual não é compatível."
 		"pt_p"			"{1} recebeu Munição Especial... Mas a arma atual não é compatível."
 	}
+	"REWARD_LASER"
+	{
+		"en"			"Rewarded Laser Sight"
+		"es"			"Obtuviste Mira Láser"
+		"las"			"Obtuviste Mira Láser"
+		"pt"			"Recompensa: Mira Laser"
+		"pt_p"			"Recompensa: Mira Laser"
+	}
+	"REWARD_LASER_PLAYER"
+	{
+		"#format"		"{1:N}"
+		"en"			"Rewarded Laser Sight to {1}"
+		"es"			"{1} obtuvo Mira Láser"
+		"las"			"{1} obtuvo Mira Láser"
+		"pt"			"{1} recebeu Mira Laser"
+		"pt_p"			"{1} recebeu Mira Laser"
+	}
+	"REWARD_LASER_FAILURE"
+	{
+		"en"			"Rewarded Laser Sight... But your weapon already has one or can't receive it."
+		"es"			"Obtuviste Mira Láser... Pero tu arma ya la tiene o no es compatible."
+		"las"			"Obtuviste Mira Láser... Pero tu arma ya la tiene o no es compatible."
+		"pt"			"Recompensa: Mira Laser... Mas sua arma já possui ou não é compatível."
+		"pt_p"			"Recompensa: Mira Laser... Mas a tua arma já possui ou não é compatível."
+	}
+	"REWARD_LASER_FAILURE_PLAYER"
+	{
+		"#format"		"{1:N}"
+		"en"			"Rewarded Laser Sight to {1}... But their weapon already has one or can't receive it."
+		"es"			"{1} obtuvo Mira Láser... Pero su arma ya la tiene o no es compatible."
+		"las"			"{1} obtuvo Mira Láser... Pero su arma ya la tiene o no es compatible."
+		"pt"			"{1} recebeu Mira Laser... Mas a arma atual já possui ou não é compatível."
+		"pt_p"			"{1} recebeu Mira Laser... Mas a arma atual já possui ou não é compatível."
+	}
+	"REWARD_INFAMMO"
+	{
+		"en"			"Rewarded Infinite Ammo"
+		"es"			"Obtuviste Munición Infinita"
+		"las"			"Obtuviste Munición Infinita"
+		"pt"			"Recompensa: Munição Infinita"
+		"pt_p"			"Recompensa: Munição Infinita"
+	}
+	"REWARD_INFAMMO_PLAYER"
+	{
+		"#format"		"{1:N}"
+		"en"			"Rewarded Infinite Ammo to {1}"
+		"es"			"{1} obtuvo Munición Infinita"
+		"las"			"{1} obtuvo Munición Infinita"
+		"pt"			"{1} recebeu Munição Infinita"
+		"pt_p"			"{1} recebeu Munição Infinita"
+	}
+	"REWARD_DAMAGE"
+	{
+		"en"			"Rewarded Damage Boost"
+		"es"			"Obtuviste Daño Aumentado"
+		"las"			"Obtuviste Daño Aumentado"
+		"pt"			"Recompensa: Dano Aumentado"
+		"pt_p"			"Recompensa: Dano Aumentado"
+	}
+	"REWARD_DAMAGE_PLAYER"
+	{
+		"#format"		"{1:N}"
+		"en"			"Rewarded Damage Boost to {1}"
+		"es"			"{1} obtuvo Daño Aumentado"
+		"las"			"{1} obtuvo Daño Aumentado"
+		"pt"			"{1} recebeu Dano Aumentado"
+		"pt_p"			"{1} recebeu Dano Aumentado"
+	}
+	"REWARD_SHIELD"
+	{
+		"en"			"Rewarded Damage Shield"
+		"es"			"Obtuviste Escudo de Daño"
+		"las"			"Obtuviste Escudo de Daño"
+		"pt"			"Recompensa: Escudo de Dano"
+		"pt_p"			"Recompensa: Escudo de Dano"
+	}
+	"REWARD_SHIELD_PLAYER"
+	{
+		"#format"		"{1:N}"
+		"en"			"Rewarded Damage Shield to {1}"
+		"es"			"{1} obtuvo Escudo de Daño"
+		"las"			"{1} obtuvo Escudo de Daño"
+		"pt"			"{1} recebeu Escudo de Dano"
+		"pt_p"			"{1} recebeu Escudo de Dano"
+	}
 }
