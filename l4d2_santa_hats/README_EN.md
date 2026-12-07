@@ -5,11 +5,11 @@ SourceMod plugin for **Left 4 Dead 2** that attaches Santa hats to the heads of 
 ## Credits
 - **Plugin Creator:** CyberZoio
 - **Santa Hat Model (B.M.O.C.):** Valve (Team Fortress 2) / Noel TF2 ([GameBanana #206125](https://gamebanana.com/mods/206125))
-- **Version:** `1.5.2`
+- **Version:** `1.5.3`
 - **Dependencies:** SourceMod 1.12+, `sdktools`, `sdkhooks`, `clientprefs` (SM built-in; no external dependencies)
 
 ## Changes from Original
-- Original plugin created from scratch by **CyberZoio** (v1.5.2), using the B.M.O.C. model (Valve / Noel TF2) hex-relocated to `models/santahats/` with clean L4D2 `.vmt` materials (no TF2 proxies or path conflicts).
+- Original plugin created from scratch by **CyberZoio** (v1.5.3), using the B.M.O.C. model (Valve / Noel TF2) hex-relocated to `models/santahats/` with clean L4D2 `.vmt` materials (no TF2 proxies or path conflicts).
 - Includes personal `!santahatmenu` saved via `clientprefs`, Red/Blue color selection, `SDKHook_SetTransmit` `ERROR` protection, automatic head-attachment fallback for Special Infected, and separate ConVars for Tank and Witch (disabled by default while under calibration).
 
 ## Features

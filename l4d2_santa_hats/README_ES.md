@@ -5,11 +5,11 @@ Plugin de SourceMod para **Left 4 Dead 2** que coloca gorros de Navidad en la ca
 ## Créditos
 - **Creador del Plugin:** CyberZoio
 - **Modelo del Gorro (B.M.O.C.):** Valve (Team Fortress 2) / Noel TF2 ([GameBanana #206125](https://gamebanana.com/mods/206125))
-- **Versión:** `1.5.2`
+- **Versión:** `1.5.3`
 - **Dependencias:** SourceMod 1.12+, `sdktools`, `sdkhooks`, `clientprefs` (nativos de SM; sin dependencias externas)
 
 ## Cambios respecto al Original
-- Plugin original creado desde cero por **CyberZoio** (v1.5.2), usando el modelo B.M.O.C. (Valve / Noel TF2) reubicado a `models/santahats/` con materiales `.vmt` limpios para L4D2 (sin proxies de TF2 ni conflictos de rutas).
+- Plugin original creado desde cero por **CyberZoio** (v1.5.3), usando el modelo B.M.O.C. (Valve / Noel TF2) reubicado a `models/santahats/` con materiales `.vmt` limpios para L4D2 (sin proxies de TF2 ni conflictos de rutas).
 - Incluye menú individual `!santahatmenu` guardado con `clientprefs`, selección de color (Rojo/Azul), protección `SDKHook_SetTransmit` contra `ERROR`, fallback automático de attachments de cabeza para Especiales y ConVars separadas para Tank y Witch (desactivados por defecto mientras se calibran).
 
 ## Funcionalidades
