@@ -1,133 +1,112 @@
-//English by Mi.Cura, Harry
-//繁體中文 by Harry
-//简体中文 by Target, Harry
-//spanish language by hckr
-//Suomalainen by HekuT
-//日本語 by HekuT, faketuna
-//Russian by HekuT, berry
-//ukrainian by HekuT
-
 "Phrases"
 {
 	"A surviving Bot was added."
 	{
-		"en" "A survivor bot was added to the team!"
-		"zho" "已召喚一個倖存者Bot."
-		"chi" "已生成一个生还者Bot."
-        "es" "Se añadió un Bot sobreviviente."
-		"fi" "Eloonjäänyt botti lisättiin."
-		"jp" "生存者botがチームに追加されました!"
-		"ru" "Добавлен бот за выживших."
-		"ua" "Доданий бот за тих, що вижили."
+		"en"		"A survivor bot was added to the team!"
+		"las"		"¡Se agregó un bot sobreviviente al equipo!"
+		"es"		"¡Se ha añadido un bot superviviente al equipo!"
+		"pt"		"Um bot sobrevivente foi adicionado à equipe!"
+		"pt_p"		"Foi adicionado um bot sobrevivente à equipa!"
 	}
+
 	"Impossible to generate a bot at the moment."
 	{
-		"en" "A survivor bot can't be spawned right now."
-		"zho" "此時此刻無法召喚一個倖存者Bot."
-		"chi" "这时候无法生成一个生还者Bot."
-        "es" "Imposible generar un bot en este momento."
-		"fi" "Ei voi tuottaa botti tällä hetkellä."
-		"jp" "生存者botは現在スポーン出来ません。"
-		"ru" "Сейчас невозможно создать бота."
-		"ua" "Зараз неможливо створити бота."
+		"en"		"A survivor bot can't be spawned right now."
+		"las"		"No es posible generar un bot sobreviviente en este momento."
+		"es"		"No es posible generar un bot superviviente en este momento."
+		"pt"		"Não é possível gerar um bot sobrevivente no momento."
+		"pt_p"		"Não é possível gerar um bot sobrevivente neste momento."
 	}
+
 	"Please wait to be revived or rescued"
 	{
 		"#format"	"{1:N}"
-		"en" "[MultiSlots] {1}, Please wait to be revived or rescued."
-		"zho" "[MultiSlots] {1}, 請等待救援或復活."
-		"chi" "[MultiSlots] {1}, 请等待救援或复活."
-        "es" "[MultiSlots] {1}, Por favor, espera a ser revivido o rescatado."
-		"fi" "[MultiSlots] {1}, Odota, että sinun menee elvytetään tai pelastetaan."
-		"jp" "[MultiSlots] {1}, 蘇生もしくは救助されるまでお待ち下さい。"
-		"ru" "[MultiSlots] {1}, Подождите, пока вас поднимут или спасут."
-		"ru" "[MultiSlots] {1}, Вы бездействуете. Нажмите ЛКМ для возврата к выжившим!"
-		"ua" "[MultiSlots] {1}, Почекайте, поки Вас піднімуть або врятують."
+		"en"		"[MultiSlots] {1}, please wait to be revived or rescued."
+		"las"		"[MultiSlots] {1}, por favor espera a ser revivido o rescatado."
+		"es"		"[MultiSlots] {1}, por favor, espera a ser revivido o rescatado."
+		"pt"		"[MultiSlots] {1}, aguarde para ser revivido ou resgatado."
+		"pt_p"		"[MultiSlots] {1}, aguarda para seres revivido ou resgatado."
 	}
+
 	"You are idle. press the left mouse button to join the survivors!"
 	{
-		"en" "Press left mouse button to join survivors!"
-		"zho" "你正在閒置. 請按滑鼠左鍵加入倖存者!"
-		"chi" "你正在闲置. 请按鼠标左键加入生还者!"
-        "es" "Estás ocioso. ¡Presiona el botón izquierdo del ratón para unirte a los supervivientes!"
-		"fi" "Olet tyhjäkäynnillä. Paina hiiren vasenta painiketta liittyäksesit selviytyjiin!"
-		"jp" "現在休憩中です。左クリックで生存者としてゲームに参加できます!"
-		"ru" "Вы уже в команде выживших."
-		"ua" "Ви відійшли. Натисніть ЛКМ, щоб повернутися в команду!"
+		"en"		"You are idle. Press the left mouse button to join the survivors!"
+		"las"		"Estás inactivo. ¡Presiona el botón izquierdo del mouse para volver con los sobrevivientes!"
+		"es"		"Estás inactivo. ¡Pulsa el botón izquierdo del ratón para volver con los supervivientes!"
+		"pt"		"Você está ausente. Pressione o botão esquerdo do mouse para voltar aos sobreviventes!"
+		"pt_p"		"Estás ausente. Prime o botão esquerdo do rato para voltar aos sobreviventes!"
 	}
+
 	"You are already on the team of survivors."
 	{
-		"en" "You are already on the survivor team!"
-		"zho" "你已在倖存者隊伍."
-		"chi" "你已在生还者队伍."
-        "es" "Ya estás en el equipo de sobrevivientes."
-		"fi" "Olet selviytyneiden joukkueessa."
-		"jp" "すでに生存者チームに参加しています!"
-		"ru" "Вы уже в команде выживших."
-		"ua" "Ви вже в команді тих, що вижили."
+		"en"		"You are already on the survivor team!"
+		"las"		"¡Ya estás en el equipo de sobrevivientes!"
+		"es"		"¡Ya estás en el equipo de supervivientes!"
+		"pt"		"Você já está na equipe dos sobreviventes!"
+		"pt_p"		"Já estás na equipa dos sobreviventes!"
 	}
+
 	"Type in chat !join To join the survivors"
 	{
 		"#format"	"{1:N}"
-		"en" "[{green}MultiSlots{default}] {1}, Type {olive}!join{default} to join the survivors!"
-		"zho" "[{green}MultiSlots{default}] {1}, 聊天視窗輸入 {olive}!join{default} 來加入倖存者隊伍."
-		"chi" "[{green}MultiSlots{default}] {1}, 聊天窗口输入 {olive}!join{default} 来加入生还者队伍."
-        "es" "[{green}MultiSlots{default}] {1}, Escribe en el chat {olive}!join{default} para unirse a los supervivientes."
-		"fi" "[{green}MultiSlots{default}] {1}, Kirjoita chatissa {olive}!join{default} Liity selviytyneisiin."
-		"jp" "[{green}MultiSlots{default}] {1}, 生存者チームに参加するにはチャットに{olive}!join{default}と入力してください!"
-		"ru" "[{green}MultiSlots{default}] {1}, Введите в чате {olive}!join{default} для присоединения к выжившим."
-		"ua" "[{green}MultiSlots{default}] {1}, Введіть в чаті {olive}!join{default} , щоб приєднатися до тих, що вижили."
+		"en"		"[{green}MultiSlots{default}] {1}, type {olive}!join{default} in chat to join the survivors!"
+		"las"		"[{green}MultiSlots{default}] {1}, escribe {olive}!join{default} en el chat para unirte a los sobrevivientes."
+		"es"		"[{green}MultiSlots{default}] {1}, escribe {olive}!join{default} en el chat para unirte a los supervivientes."
+		"pt"		"[{green}MultiSlots{default}] {1}, digite {olive}!join{default} no chat para entrar nos sobreviventes!"
+		"pt_p"		"[{green}MultiSlots{default}] {1}, escreve {olive}!join{default} no chat para te juntares aos sobreviventes!"
 	}
+
 	"The survivors has started the game, please wait to be resurrected or rescued"
 	{
-		"en" "Your team already started the map.\nYou need reviving or rescuing."
-		"zho" "倖存者已開始遊戲一陣子，請等待救援或復活"
-		"chi" "生还者已开始游戏一段时间，请等待救援或复活"
-        "es" "Los sobrevivientes han comenzado el juego, por favor espere a ser resucitado o rescatado."
-		"fi" "Selviytyneet tulevat pelin alkamisen leikki aikana, odottavat, että heidät herätetään kuolleista"
-		"jp" "すでにマップが開始されています。蘇生もしくは救助されるまでお待ち下さい。"
-		"ru" "Выживший зашёл во время начатой игры, ожидайте воскрешения или спасения"
-		"ua" "Той, що вижив зайшов під час початої гри, чекайте воскресіння або порятунку"
+		"en"		"Your team has already started the map.\nPlease wait to be revived or rescued."
+		"las"		"Tu equipo ya comenzó el mapa.\nPor favor espera a ser revivido o rescatado."
+		"es"		"Tu equipo ya ha empezado el mapa.\nPor favor, espera a ser revivido o rescatado."
+		"pt"		"Sua equipe já começou o mapa.\nAguarde para ser revivido ou resgatado."
+		"pt_p"		"A tua equipa já começou o mapa.\nAguarda para seres revivido ou resgatado."
 	}
+
 	"No Bots for replacement."
 	{
-		"en" "There are no bots to takeover right now."
-		"zho" "沒有倖存者Bot能取代."
-		"chi" "没有生还者Bot能控制."
-        "es" "No hay bots de reemplazo."
-		"fi" " Ei botteja korvaamista varten."
-		"jp" "現在入れ替われるbotが存在しません。"
-		"ru" "Нет ботов для замены."
-		"ua" "Немає ботів для заміни."
+		"en"		"There are no bots available to take over right now."
+		"las"		"No hay bots disponibles para tomar el control en este momento."
+		"es"		"No hay bots disponibles para sustituir en este momento."
+		"pt"		"Não há bots disponíveis para substituir no momento."
+		"pt_p"		"Não há bots disponíveis para substituir neste momento."
 	}
+
 	"No Second Chance"
 	{
-		"en" "[{green}MultiSlots{default}] You already played on the {blue}Survivor Team{default} this round. You will spawn {green}dead{default}."
-		"zho" "[{green}MultiSlots{default}] 你已於當前回合當過{blue}生還者隊伍{default}. 給予 {green}死亡{default} Bot."
-		"chi" "[{green}MultiSlots{default}] 你已于当前回合当过{blue}生还者队伍{default}. 给予 {green}死亡{default} Bot."
-		"jp" "[{green}MultiSlots{default}] このラウンドで既に{blue}生存者チーム{default}として参加していたため、{green}死亡{default}した状態でスポーンします。"
-		"ru" "[{green}MultiSlots{default}] В этом раунде вы уже играли в {blue}команде выживших{default}. Вы появитесь {green}мёртвым{default}."
+		"en"		"[{green}MultiSlots{default}] You already played on the {blue}Survivor Team{default} this round. You will spawn {green}dead{default}."
+		"las"		"[{green}MultiSlots{default}] Ya jugaste en el {blue}Equipo de Sobrevivientes{default} en esta ronda. Aparecerás {green}muerto{default}."
+		"es"		"[{green}MultiSlots{default}] Ya has jugado en el {blue}Equipo de Supervivientes{default} esta ronda. Aparecerás {green}muerto{default}."
+		"pt"		"[{green}MultiSlots{default}] Você já jogou na {blue}Equipe dos Sobreviventes{default} nesta rodada. Você nascerá {green}morto{default}."
+		"pt_p"		"[{green}MultiSlots{default}] Já jogaste na {blue}Equipa dos Sobreviventes{default} nesta ronda. Vais aparecer {green}morto{default}."
 	}
+
 	"Sorry! No survivor slots"
 	{
-		"en" "Sorry! Numbers of survivor has reached limit!"
-		"zho" "抱歉! 倖存者數量已達上限!"
-		"chi" "抱歉! 生还者数量已达上限!"
-		"jp" "ごめんなさい! 生存者の人数が制限に達しました!"
-		"ru" "Извините! Количество выживших достигло предела!"
+		"en"		"Sorry! The survivor slot limit has been reached!"
+		"las"		"¡Lo sentimos! ¡Se alcanzó el límite de espacios para sobrevivientes!"
+		"es"		"¡Lo sentimos! ¡Se ha alcanzado el límite de espacios para supervivientes!"
+		"pt"		"Desculpe! O limite de vagas para sobreviventes foi atingido!"
+		"pt_p"		"Desculpa! O limite de vagas para sobreviventes foi atingido!"
 	}
+
 	"Too many survivors, unbalance"
 	{
-		"en" "Sorry! Team is unbalance, too many players in survivor team!"
-		"zho" "抱歉! 隊伍目前不平衡, 太多玩家在倖存者隊伍!"
-		"chi" "抱歉! 队伍目前不平衡, 太多玩家在生还者队伍!"
-		"jp" "ごめんなさい! 生存者チームの人数が多すぎるためバランスを取る必要があります!"
-		"ru" "Извините! Баланс команды нарушен, слишком много игроков в команде выживших!"	
+		"en"		"Sorry! Teams are unbalanced, too many players on the survivor team!"
+		"las"		"¡Lo sentimos! ¡Los equipos están desbalanceados, hay demasiados jugadores en el equipo de sobrevivientes!"
+		"es"		"¡Lo sentimos! ¡Los equipos están desequilibrados, hay demasiados jugadores en el equipo de supervivientes!"
+		"pt"		"Desculpe! As equipes estão desbalanceadas, há muitos jogadores nos sobreviventes!"
+		"pt_p"		"Desculpa! As equipas estão desequilibradas, há demasiados jogadores nos sobreviventes!"
 	}
+
 	"Your steam id not authorized"
 	{
-		"en" "[{green}MultiSlots{default}] Unable to join survivor! Your steamid isn't fully authenticated, please WAIT!"
-		"zho" "[{green}MultiSlots{default}] 無法加入倖存者! 你的steamid尚未完全驗證, 請等待steam驗證!"
-		"chi" "[{green}MultiSlots{default}] 无法加入幸存者! 你的steamid尚未完全验证, 请等待steam验证!"
+		"en"		"[{green}MultiSlots{default}] Unable to join the survivors! Your SteamID isn't fully authenticated yet, please wait!"
+		"las"		"[{green}MultiSlots{default}] ¡No puedes unirte a los sobrevivientes! Tu SteamID aún no está completamente autenticado, ¡por favor espera!"
+		"es"		"[{green}MultiSlots{default}] ¡No puedes unirte a los supervivientes! Tu SteamID aún no está completamente autenticado, ¡por favor, espera!"
+		"pt"		"[{green}MultiSlots{default}] Não foi possível entrar nos sobreviventes! Seu SteamID ainda não foi autenticado, aguarde!"
+		"pt_p"		"[{green}MultiSlots{default}] Não foi possível entrar nos sobreviventes! O teu SteamID ainda não está autenticado, aguarda!"
 	}
 }
