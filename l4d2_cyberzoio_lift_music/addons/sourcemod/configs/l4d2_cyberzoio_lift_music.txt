@@ -1,0 +1,39 @@
+// ============================================================================
+// [L4D2] CyberZoio Lift Music - Lista de Musicas
+// Autor: CyberZoio
+// ============================================================================
+// Coloque UMA musica por linha (caminho relativo a pasta sound/ do servidor).
+// Linhas vazias ou iniciadas com //, # ou ; sao ignoradas.
+//
+// Formatos aceitos:
+//   caminho/da/musica.mp3
+//   caminho/da/musica.mp3 | Nome Amigavel para Anuncio no Chat
+//
+// Observacoes importantes:
+// - Tanto faz incluir "sound/" no inicio ou nao; o plugin ajusta automaticamente.
+// - Barras "\" sao convertidas automaticamente para "/".
+// - Recomendado: arquivos MP3 ou WAV em 44100 Hz (padrao do motor Source/L4D2).
+// - Para musicas personalizadas, os arquivos devem estar no servidor (e FastDL
+//   ou VPK distribuido aos jogadores) dentro da pasta left4dead2/sound/.
+// - Apos editar este arquivo com o servidor rodando, use: sm_lm_reload
+// ============================================================================
+
+// --- Exemplos de musicas personalizadas (remova o // para ativar) ---
+// cyberzoio/lift_music/elevador_01.mp3 | Garota de Ipanema (Elevador)
+// cyberzoio/lift_music/elevador_02.mp3 | Musica Classica de Elevador
+// cyberzoio/lift_music/balsa_01.wav    | Tema da Balsa
+
+// --- Exemplos usando musicas nativas do proprio L4D2 (prontas para teste) ---
+// music/flu/jukebox/all_i_want_for_xmas.wav    | Midnight Riders - All I Want For Xmas
+// music/flu/jukebox/re_your_brains.wav         | Jonathan Coulton - Re: Your Brains
+// music/flu/jukebox/still_alive.wav            | Portal - Still Alive
+// music/flu/jukebox/saints_will_never_come.wav | Midnight Riders - The Saints Will Never Come
+
+cyberzoio/music/azeitona1.mp3
+cyberzoio/music/boate1.mp3
+cyberzoio/music/dako1.mp3
+cyberzoio/music/heman1.mp3
+cyberzoio/music/lavem1.mp3
+cyberzoio/music/miku1.mp3
+cyberzoio/music/zelda1.mp3
+cyberzoio/music/tumetrai.mp3
