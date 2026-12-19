@@ -4,7 +4,7 @@ SourceMod plugin for Left 4 Dead 2 that creates a disco / Easter Egg show featur
 
 Credits
 - Creator: CyberZoio
-- Version: 1.0.0
+- Version: 1.1.0
 - Dependencies: SourceMod 1.11 / 1.12 (sdktools, built into SourceMod)
 
 Features
@@ -13,12 +13,12 @@ Features
 - Colored Low Fog / Smoke: low-lying env_smokestack (particle/SmokeStack.vmt) at ~50% transparency (alpha = 128), color-synced with the dance floor.
 - Spinning Witch on the Pole: calibrated pose and grip (m_nSequence = 52), orbiting smoothly around the pole with subtle vertical bobbing. Supports Normal Witch and Bride Witch (witch_bride), plus a live interactive in-game menu (!poledance_menu) to fine-tune X/Y/Z, Pitch/Roll/Yaw, animation sequence, frame, and model.
 - Looping 3D Ambient Music: positional 3D audio emitted from the pole, configurable via cfg/sourcemod/l4d2_cyberzoio_witch_poledance.cfg (supports custom .mp3 or .wav with automatic FastDL and ships ready with native L4D2 music/flu/jukebox/save_me_some_sugar_mono.wav) and configurable loop duration (l4d2_poledance_music_loop_time).
-- Per-Map Saved Spawns + Proximity Trigger: save one stage position per map in addons/sourcemod/configs/l4d2_cyberzoio_witch_poledance_spawns.cfg using !poledance_save. Automatically triggers when a living survivor enters the proximity radius (l4d2_poledance_trigger_enable "1"), or spawns immediately at round start ("0").
+- Per-Map Saved Spawns + Custom Proximity Trigger: save one stage position per map in addons/sourcemod/configs/l4d2_cyberzoio_witch_poledance_spawns.cfg using !poledance_save (or !poledance_save <radius> / !poledance_save <X> <Y> <Z>). Each map can define its own trigger volume — 3D box (trigger_size), custom radius (trigger_distance), custom trigger center (trigger_origin), and auto-stop distance (trigger_autostop) — or fall back to the global ConVars. Triggers on survivor proximity (l4d2_poledance_trigger_enable "1") or spawns at round start ("0").
 
 Commands (Admin — ADMFLAG_GENERIC)
 - !poledance - Spawns the stage, lights, music, and Witch at your aim position.
 - !poledance_del - Removes the stage, effects, Witch, and stops music.
-- !poledance_save - Saves the current stage (or aim) position for the current map.
+- !poledance_save [radius | X Y Z] - Saves the current stage (or aim) position for the current map, with optional trigger radius or box size.
 - !poledance_unsave - Deletes the saved spawn for the current map.
 - !poledance_menu - Opens the live X/Y/Z, rotation, animation, and frame calibration menu.
 - !poledance_witch_info - Prints all current Witch calibration values to chat and console.
@@ -70,6 +70,30 @@ ConVars (cfg/sourcemod/l4d2_cyberzoio_witch_poledance.cfg)
 - l4d2_poledance_witch_yaw (Default: 164.0) - Yaw orientation relative to the pole.
 - l4d2_poledance_witch_pitch (Default: -7.0) - Witch Pitch tilt.
 - l4d2_poledance_witch_roll (Default: -14.0) - Witch Roll tilt.
+
+Per-Map Spawns & Custom Triggers (addons/sourcemod/configs/l4d2_cyberzoio_witch_poledance_spawns.cfg)
+Each map can define its own trigger volume using a 3D box (trigger_size) or a custom radius (trigger_distance), plus an optional offset center (trigger_origin) and per-map auto-stop distance (trigger_autostop). When omitted, the global ConVars are used.
+
+"PoledanceSpawns"
+{
+    "c6m2_bedlam"
+    {
+        "origin"            "1849.136719 4838.884766 -151.968750"
+        "yaw"               "-0.040003"
+        "trigger_size"      "500.0 300.0 160.0"
+        "trigger_origin"    "1849.136719 4838.884766 -151.968750"
+        "trigger_autostop"  "0.0"
+    }
+    "c5m4_quarter"
+    {
+        "origin"            "-885.457397 1798.152344 80.031250"
+        "yaw"               "-178.831345"
+        "trigger_distance"  "220.0"
+    }
+}
+
+- Priority: trigger_size (AABB box X Y Z in units) -> trigger_distance (radius in units) -> ConVar l4d2_poledance_trigger_distance.
+- In-game command: !poledance_save (keeps existing trigger), !poledance_save 500 (saves radius), or !poledance_save 400 250 150 (saves X Y Z box).
 
 Installation
 1. Copy the addons/ and cfg/ folders into your server's left4dead2/ directory.

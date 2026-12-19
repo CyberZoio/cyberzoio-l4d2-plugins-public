@@ -4,7 +4,7 @@ Plugin de SourceMod para **Left 4 Dead 2** que cria um show estilo discoteca / E
 
 ## Créditos
 - **Criador:** CyberZoio
-- **Versão:** `1.0.0`
+- **Versão:** `1.1.0`
 - **Dependências:** SourceMod 1.11 / 1.12 (`sdktools`, nativo do SourceMod)
 
 ## Funcionalidades
@@ -13,14 +13,14 @@ Plugin de SourceMod para **Left 4 Dead 2** que cria um show estilo discoteca / E
 - **Fumaça baixa colorida:** emissor `env_smokestack` (`particle/SmokeStack.vmt`) com 50% de transparência (`alpha = 128`) sincronizado com as cores da pista.
 - **Witch girando no poste:** pose e encaixe calibrados (`m_nSequence = 52`), girando suavemente ao redor do tubo com leve sobe-e-desce e suporte a **Witch Normal** ou **Witch Noiva** (`witch_bride`), além de menu interativo in-game (`!poledance_menu`) para calibrar X/Y/Z, Pitch/Roll/Yaw, animação, frame e modelo em tempo real.
 - **Música ambiente 3D em loop:** som 3D posicional emitido no tubo, personalizável via `cfg/sourcemod/l4d2_cyberzoio_witch_poledance.cfg` (aceita `.mp3` ou `.wav` customizados com FastDL automático e já vem configurado com `music/flu/jukebox/save_me_some_sugar_mono.wav` nativa do L4D2) e tempo de loop configurável (`l4d2_poledance_music_loop_time`).
-- **Spawns salvos por mapa + Gatilho por aproximação:** salve uma posição por mapa em `addons/sourcemod/configs/l4d2_cyberzoio_witch_poledance_spawns.cfg` usando `!poledance_save`. O evento pode disparar automaticamente quando um sobrevivente vivo entrar no raio de aproximação (`l4d2_poledance_trigger_enable "1"`) ou spawnar logo no início do round (`"0"`).
+- **Spawns salvos por mapa + Gatilho por aproximação customizável:** salve uma posição por mapa em `addons/sourcemod/configs/l4d2_cyberzoio_witch_poledance_spawns.cfg` usando `!poledance_save` (ou `!poledance_save <raio>` / `!poledance_save <X> <Y> <Z>`). Cada mapa pode ter seu próprio tamanho de trigger — por caixa 3D (`trigger_size`), por raio (`trigger_distance`), centro deslocado (`trigger_origin`) e distância de auto-stop (`trigger_autostop`) — ou usar o padrão global das ConVars. O evento pode disparar por aproximação (`l4d2_poledance_trigger_enable "1"`) ou logo no início do round (`"0"`).
 
 ## Comandos (Admin — `ADMFLAG_GENERIC`)
 | Comando | Descrição |
 |---|---|
 | `!poledance` | Spawna o palco completo + Witch onde você está mirando. |
 | `!poledance_del` | Remove o palco, efeitos, Witch e para a música. |
-| `!poledance_save` | Salva a posição atual do palco (ou mira) para o mapa atual. |
+| `!poledance_save [raio \| X Y Z]` | Salva a posição atual do palco (ou mira) para o mapa atual, com raio ou caixa de trigger opcional. |
 | `!poledance_unsave` | Remove o spawn salvo do mapa atual. |
 | `!poledance_menu` | Abre o menu interativo de posicionamento X/Y/Z, rotação, animação e frame da Witch. |
 | `!poledance_witch_info` | Exibe no chat e console todos os valores atuais da Witch. |
@@ -74,6 +74,31 @@ Plugin de SourceMod para **Left 4 Dead 2** que cria um show estilo discoteca / E
 | `l4d2_poledance_witch_yaw` | `164.0` | Orientação Yaw relativa ao tubo. |
 | `l4d2_poledance_witch_pitch` | `-7.0` | Inclinação Pitch da Witch. |
 | `l4d2_poledance_witch_roll` | `-14.0` | Inclinação Roll da Witch. |
+
+## Configuração de Spawns e Triggers por Mapa (`addons/sourcemod/configs/l4d2_cyberzoio_witch_poledance_spawns.cfg`)
+Cada mapa pode definir seu próprio tamanho de gatilho por **caixa 3D (`trigger_size`)** ou por **raio (`trigger_distance`)**, além de centro deslocado (`trigger_origin`) e distância de auto-stop (`trigger_autostop`). Se omitidos, o plugin usa os valores globais das ConVars.
+
+```vdf
+"PoledanceSpawns"
+{
+    "c6m2_bedlam"
+    {
+        "origin"            "1849.136719 4838.884766 -151.968750"
+        "yaw"               "-0.040003"
+        "trigger_size"      "500.0 300.0 160.0"
+        "trigger_origin"    "1849.136719 4838.884766 -151.968750"
+        "trigger_autostop"  "0.0"
+    }
+    "c5m4_quarter"
+    {
+        "origin"            "-885.457397 1798.152344 80.031250"
+        "yaw"               "-178.831345"
+        "trigger_distance"  "220.0"
+    }
+}
+```
+- **Prioridade:** `trigger_size` (caixa AABB `X Y Z` em units) → `trigger_distance` (raio em units) → ConVar `l4d2_poledance_trigger_distance`.
+- **Pelo comando no jogo:** `!poledance_save` (preserva o trigger atual), `!poledance_save 500` (salva raio) ou `!poledance_save 400 250 150` (salva caixa `X Y Z`).
 
 ## Instalação
 1. Copie as pastas `addons/` e `cfg/` para dentro da pasta `left4dead2/` do seu servidor.

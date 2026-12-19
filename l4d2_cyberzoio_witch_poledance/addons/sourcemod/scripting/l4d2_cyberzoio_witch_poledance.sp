@@ -4,7 +4,7 @@
 #include <sourcemod>
 #include <sdktools>
 
-#define PLUGIN_VERSION "1.0.0"
+#define PLUGIN_VERSION "1.1.0"
 
 #define SPAWN_CONFIG_REL "configs/l4d2_cyberzoio_witch_poledance_spawns.cfg"
 
@@ -174,6 +174,12 @@ bool g_bHasSavedSpawn = false;
 bool g_bTriggerArmed = false;
 float g_vSavedOrigin[3];
 float g_fSavedYaw = 0.0;
+bool g_bSavedHasTriggerOrigin = false;
+float g_vSavedTriggerOrigin[3];
+bool g_bSavedHasTriggerBox = false;
+float g_vSavedTriggerSize[3];
+float g_fSavedTriggerDist = 0.0;
+float g_fSavedTriggerAutoStop = -1.0;
 
 // ConVars de musica ambiente 3D, gatilho por aproximacao e posicao da Witch
 ConVar g_cvMusicEnable;
@@ -241,7 +247,7 @@ public void OnPluginStart()
     RegAdminCmd("sm_poledance_witch_rot",   Cmd_SetWitchRot,    ADMFLAG_GENERIC, "Ajusta inclinacao pitch/roll da Witch no poste (ex: !poledance_witch_rot -15 6).");
     RegAdminCmd("sm_poledance_witch_info",  Cmd_WitchInfo,      ADMFLAG_GENERIC, "Mostra todos os parametros atuais da Witch para calibracao.");
     RegAdminCmd("sm_poledance_menu",        Cmd_WitchMenu,      ADMFLAG_GENERIC, "Abre o menu interativo de posicionamento X/Y/Z e rotacao da Witch.");
-    RegAdminCmd("sm_poledance_save",        Cmd_SaveMapSpawn,   ADMFLAG_GENERIC, "Salva o spawn do palco para o mapa atual em sourcemod/configs.");
+    RegAdminCmd("sm_poledance_save",        Cmd_SaveMapSpawn,   ADMFLAG_GENERIC, "Salva o spawn do mapa atual (opcional: <raio> ou <X> <Y> <Z>).");
     RegAdminCmd("sm_poledance_unsave",      Cmd_DeleteMapSpawn, ADMFLAG_GENERIC, "Remove o spawn salvo do mapa atual.");
 
     g_cvMusicEnable   = CreateConVar("l4d2_poledance_music_enable",    "1",                                             "Liga (1) ou desliga (0) a musica ambiente 3D do palco.", FCVAR_NOTIFY, true, 0.0, true, 1.0);
@@ -343,8 +349,7 @@ public void OnMapStart()
 public void OnMapEnd()
 {
     StopTriggerTimer();
-    g_bHasSavedSpawn = false;
-    g_bTriggerArmed = false;
+    ResetSavedSpawnState();
     DestroyStage();
 }
 
@@ -445,18 +450,61 @@ public Action Cmd_SaveMapSpawn(int client, int args)
         saveYaw = eyeAng[1];
     }
 
-    if (SaveCurrentMapSpawn(saveOrigin, saveYaw))
+    // Modo de atualizacao do trigger via argumentos opcionais:
+    // 0 = preserva configuracoes de trigger ja existentes no arquivo
+    // 1 = define trigger_distance (raio)
+    // 2 = define trigger_size (caixa X Y Z)
+    int triggerMode = 0;
+    float customDist = 0.0;
+    float customSize[3];
+
+    if (args == 1)
+    {
+        triggerMode = 1;
+        customDist = GetCmdArgFloat(1);
+    }
+    else if (args >= 3)
+    {
+        customSize[0] = GetCmdArgFloat(1);
+        customSize[1] = GetCmdArgFloat(2);
+        customSize[2] = GetCmdArgFloat(3);
+
+        if (customSize[0] <= 0.0 || customSize[1] <= 0.0 || customSize[2] <= 0.0)
+        {
+            PrintToChat(client, "\x04[Poledance]\x01 Dimensoes invalidas para caixa. Use valores positivos: \x03!poledance_save <X> <Y> <Z>\x01");
+            return Plugin_Handled;
+        }
+        triggerMode = 2;
+    }
+    else if (args == 2)
+    {
+        PrintToChat(client, "\x04[Poledance]\x01 Uso: \x03!poledance_save\x01, \x03!poledance_save <raio>\x01 ou \x03!poledance_save <X> <Y> <Z>\x01");
+        return Plugin_Handled;
+    }
+
+    if (SaveCurrentMapSpawn(saveOrigin, saveYaw, triggerMode, customDist, customSize))
     {
         char mapName[64];
         GetCurrentMap(mapName, sizeof(mapName));
-        g_bHasSavedSpawn = true;
-        g_vSavedOrigin[0] = saveOrigin[0];
-        g_vSavedOrigin[1] = saveOrigin[1];
-        g_vSavedOrigin[2] = saveOrigin[2];
-        g_fSavedYaw = saveYaw;
+        LoadCurrentMapSpawn();
 
         PrintToChat(client, "\x04[Poledance]\x01 Spawn salvo para o mapa \x05%s\x01 (%.1f %.1f %.1f | Yaw %.1f)!",
             mapName, saveOrigin[0], saveOrigin[1], saveOrigin[2], saveYaw);
+
+        if (g_bSavedHasTriggerBox)
+        {
+            PrintToChat(client, "\x04[Poledance]\x01 Trigger do mapa: \x05Caixa %.1f x %.1f x %.1f\x01",
+                g_vSavedTriggerSize[0], g_vSavedTriggerSize[1], g_vSavedTriggerSize[2]);
+        }
+        else if (g_fSavedTriggerDist > 0.0)
+        {
+            PrintToChat(client, "\x04[Poledance]\x01 Trigger do mapa: \x05Raio %.1f units\x01", g_fSavedTriggerDist);
+        }
+        else
+        {
+            float defaultDist = (g_cvTriggerDist != null) ? g_cvTriggerDist.FloatValue : 350.0;
+            PrintToChat(client, "\x04[Poledance]\x01 Trigger do mapa: \x05Padrao da ConVar (%.1f units)\x01", defaultDist);
+        }
     }
     else
     {
@@ -473,8 +521,7 @@ public Action Cmd_DeleteMapSpawn(int client, int args)
 
     if (DeleteCurrentMapSpawn())
     {
-        g_bHasSavedSpawn = false;
-        g_bTriggerArmed = false;
+        ResetSavedSpawnState();
         StopTriggerTimer();
         ReplyToCommand(client, "[Poledance] Spawn salvo removido do mapa %s.", mapName);
     }
@@ -2125,13 +2172,33 @@ void PlayStageMusicOnce()
 // + Gatilho por aproximacao de sobreviventes
 // ============================================================================
 
+void ResetSavedSpawnState()
+{
+    g_bHasSavedSpawn = false;
+    g_bTriggerArmed = false;
+    g_fSavedYaw = 0.0;
+    g_bSavedHasTriggerOrigin = false;
+    g_bSavedHasTriggerBox = false;
+    g_fSavedTriggerDist = 0.0;
+    g_fSavedTriggerAutoStop = -1.0;
+
+    for (int i = 0; i < 3; i++)
+    {
+        g_vSavedOrigin[i] = 0.0;
+        g_vSavedTriggerOrigin[i] = 0.0;
+        g_vSavedTriggerSize[i] = 0.0;
+    }
+}
+
 void GetSpawnConfigPath(char[] buffer, int maxlen)
 {
     BuildPath(Path_SM, buffer, maxlen, SPAWN_CONFIG_REL);
 }
 
-bool LoadCurrentMapSpawn(float origin[3], float &yaw)
+bool LoadCurrentMapSpawn()
 {
+    ResetSavedSpawnState();
+
     char cfgPath[PLATFORM_MAX_PATH];
     GetSpawnConfigPath(cfgPath, sizeof(cfgPath));
 
@@ -2156,13 +2223,57 @@ bool LoadCurrentMapSpawn(float origin[3], float &yaw)
         return false;
     }
 
-    kv.GetVector("origin", origin);
-    yaw = kv.GetFloat("yaw", 0.0);
+    kv.GetVector("origin", g_vSavedOrigin);
+    g_fSavedYaw = kv.GetFloat("yaw", 0.0);
+
+    char rawVal[64];
+
+    // Centro opcional do trigger (se omitido, usa a propria origin do palco)
+    kv.GetString("trigger_origin", rawVal, sizeof(rawVal), "");
+    TrimString(rawVal);
+    if (rawVal[0] != '\0')
+    {
+        kv.GetVector("trigger_origin", g_vSavedTriggerOrigin);
+        g_bSavedHasTriggerOrigin = true;
+    }
+
+    // Caixa opcional de trigger (X Y Z em units, tem prioridade sobre trigger_distance)
+    kv.GetString("trigger_size", rawVal, sizeof(rawVal), "");
+    TrimString(rawVal);
+    if (rawVal[0] != '\0')
+    {
+        kv.GetVector("trigger_size", g_vSavedTriggerSize);
+        if (g_vSavedTriggerSize[0] > 0.0 && g_vSavedTriggerSize[1] > 0.0 && g_vSavedTriggerSize[2] > 0.0)
+        {
+            g_bSavedHasTriggerBox = true;
+        }
+    }
+
+    // Raio opcional do trigger (se <= 0, faz fallback para l4d2_poledance_trigger_distance)
+    g_fSavedTriggerDist = kv.GetFloat("trigger_distance", 0.0);
+    if (g_fSavedTriggerDist < 0.0)
+    {
+        g_fSavedTriggerDist = 0.0;
+    }
+
+    // Auto-stop opcional por mapa (< 0 usa ConVar global, 0 desliga, > 0 distancia custom)
+    kv.GetString("trigger_autostop", rawVal, sizeof(rawVal), "");
+    TrimString(rawVal);
+    if (rawVal[0] != '\0')
+    {
+        g_fSavedTriggerAutoStop = kv.GetFloat("trigger_autostop", 0.0);
+        if (g_fSavedTriggerAutoStop < 0.0)
+        {
+            g_fSavedTriggerAutoStop = 0.0;
+        }
+    }
+
     delete kv;
+    g_bHasSavedSpawn = true;
     return true;
 }
 
-bool SaveCurrentMapSpawn(const float origin[3], float yaw)
+bool SaveCurrentMapSpawn(const float origin[3], float yaw, int triggerMode = 0, float customDist = 0.0, const float customSize[3] = {0.0, 0.0, 0.0})
 {
     char cfgPath[PLATFORM_MAX_PATH];
     GetSpawnConfigPath(cfgPath, sizeof(cfgPath));
@@ -2179,6 +2290,25 @@ bool SaveCurrentMapSpawn(const float origin[3], float yaw)
     kv.JumpToKey(mapName, true);
     kv.SetVector("origin", origin);
     kv.SetFloat("yaw", yaw);
+
+    if (triggerMode == 1)
+    {
+        kv.DeleteKey("trigger_size");
+        if (customDist > 0.0)
+        {
+            kv.SetFloat("trigger_distance", customDist);
+        }
+        else
+        {
+            kv.DeleteKey("trigger_distance");
+        }
+    }
+    else if (triggerMode == 2)
+    {
+        kv.DeleteKey("trigger_distance");
+        kv.SetVector("trigger_size", customSize);
+    }
+
     kv.Rewind();
 
     bool ok = kv.ExportToFile(cfgPath);
@@ -2222,21 +2352,11 @@ bool DeleteCurrentMapSpawn()
 void LoadAndArmMapSpawn()
 {
     StopTriggerTimer();
-    g_bTriggerArmed = false;
 
-    float origin[3];
-    float yaw;
-    if (!LoadCurrentMapSpawn(origin, yaw))
+    if (!LoadCurrentMapSpawn())
     {
-        g_bHasSavedSpawn = false;
         return;
     }
-
-    g_bHasSavedSpawn = true;
-    g_vSavedOrigin[0] = origin[0];
-    g_vSavedOrigin[1] = origin[1];
-    g_vSavedOrigin[2] = origin[2];
-    g_fSavedYaw = yaw;
 
     // Se gatilho por aproximacao estiver desligado (0), spawna imediatamente no inicio do round
     if (g_cvTriggerEnable != null && !g_cvTriggerEnable.BoolValue)
@@ -2274,11 +2394,35 @@ public Action Timer_CheckProximityTrigger(Handle timer)
         return Plugin_Stop;
     }
 
-    float triggerDist = (g_cvTriggerDist != null) ? g_cvTriggerDist.FloatValue : 350.0;
-    float autoStopDist = (g_cvTriggerAutoStop != null) ? g_cvTriggerAutoStop.FloatValue : 0.0;
+    float triggerCenter[3];
+    if (g_bSavedHasTriggerOrigin)
+    {
+        triggerCenter[0] = g_vSavedTriggerOrigin[0];
+        triggerCenter[1] = g_vSavedTriggerOrigin[1];
+        triggerCenter[2] = g_vSavedTriggerOrigin[2];
+    }
+    else
+    {
+        triggerCenter[0] = g_vSavedOrigin[0];
+        triggerCenter[1] = g_vSavedOrigin[1];
+        triggerCenter[2] = g_vSavedOrigin[2];
+    }
+
+    float triggerDist = (g_fSavedTriggerDist > 0.0)
+        ? g_fSavedTriggerDist
+        : ((g_cvTriggerDist != null) ? g_cvTriggerDist.FloatValue : 350.0);
+
+    float autoStopDist = (g_fSavedTriggerAutoStop >= 0.0)
+        ? g_fSavedTriggerAutoStop
+        : ((g_cvTriggerAutoStop != null) ? g_cvTriggerAutoStop.FloatValue : 0.0);
+
+    float halfX = g_vSavedTriggerSize[0] * 0.5;
+    float halfY = g_vSavedTriggerSize[1] * 0.5;
+    float halfZ = g_vSavedTriggerSize[2] * 0.5;
 
     float minDist = 999999.0;
     bool foundSurvivor = false;
+    bool survivorInTrigger = false;
 
     for (int i = 1; i <= MaxClients; i++)
     {
@@ -2289,11 +2433,28 @@ public Action Timer_CheckProximityTrigger(Handle timer)
 
         float pos[3];
         GetClientAbsOrigin(i, pos);
-        float d = GetVectorDistance(pos, g_vSavedOrigin);
+        float d = GetVectorDistance(pos, triggerCenter);
         if (d < minDist)
         {
             minDist = d;
             foundSurvivor = true;
+        }
+
+        if (!survivorInTrigger)
+        {
+            if (g_bSavedHasTriggerBox)
+            {
+                if (FloatAbs(pos[0] - triggerCenter[0]) <= halfX
+                    && FloatAbs(pos[1] - triggerCenter[1]) <= halfY
+                    && FloatAbs(pos[2] - triggerCenter[2]) <= halfZ)
+                {
+                    survivorInTrigger = true;
+                }
+            }
+            else if (d <= triggerDist)
+            {
+                survivorInTrigger = true;
+            }
         }
     }
 
@@ -2302,8 +2463,8 @@ public Action Timer_CheckProximityTrigger(Handle timer)
         return Plugin_Continue;
     }
 
-    // Ativa o evento quando o primeiro sobrevivente entra no raio
-    if (!g_bStageActive && g_bTriggerArmed && minDist <= triggerDist)
+    // Ativa o evento quando o primeiro sobrevivente entra na area/raio do gatilho
+    if (!g_bStageActive && g_bTriggerArmed && survivorInTrigger)
     {
         g_bTriggerArmed = false;
         g_vStageOrigin[0] = g_vSavedOrigin[0];
@@ -2320,7 +2481,7 @@ public Action Timer_CheckProximityTrigger(Handle timer)
         }
     }
     // Se auto-stop estiver ativo e todos se afastaram, desliga e re-arma
-    else if (g_bStageActive && autoStopDist > 0.0 && minDist >= autoStopDist)
+    else if (g_bStageActive && autoStopDist > 0.0 && !survivorInTrigger && minDist >= autoStopDist)
     {
         DestroyStage();
         g_bTriggerArmed = true;
